@@ -1,0 +1,950 @@
+<title>CBT Center Operating Manual</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../styles.css">
+
+<div class="wrap">
+<nav class="toc" aria-label="Contents">
+<details open>
+<summary>Contents</summary>
+<ol>
+<li><a href="#quick"><span class="n">00</span>Key numbers</a></li>
+<li><a href="#model"><span class="n">01</span>Operating model</a></li>
+<li><a href="#launch"><span class="n">02</span>Launch roadmap</a></li>
+<li><a href="#facility"><span class="n">03</span>Facility design</a></li>
+<li><a href="#tech"><span class="n">04</span>Computers and network</a></li>
+<li><a href="#sched"><span class="n">05</span>Scheduling and capacity</a></li>
+<li><a href="#staff"><span class="n">06</span>Staffing and training</a></li>
+<li><a href="#session"><span class="n">07</span>Running a session</a></li>
+<li><a href="#exceptions"><span class="n">08</span>Exceptions and incidents</a></li>
+<li><a href="#access"><span class="n">09</span>Accommodations</a></li>
+<li><a href="#integrity"><span class="n">10</span>Academic integrity</a></li>
+<li><a href="#design"><span class="n">11</span>Exam design for faculty</a></li>
+<li><a href="#policy"><span class="n">12</span>Course policies</a></li>
+<li><a href="#onboard"><span class="n">13</span>Faculty onboarding</a></li>
+<li><a href="#students"><span class="n">14</span>Student experience</a></li>
+<li><a href="#budget"><span class="n">15</span>Budget and funding</a></li>
+<li><a href="#metrics"><span class="n">16</span>Metrics</a></li>
+<li><a href="#timeline"><span class="n">17</span>Launch timeline</a></li>
+<li><a href="#limits"><span class="n">18</span>Evidence notes</a></li>
+<li><a href="#refs"><span class="n">19</span>References</a></li>
+</ol>
+</details>
+</nav>
+
+<main>
+<article>
+<header class="masthead">
+<p class="crumb"><a href="../index.html">Knowledge base</a></p>
+<p class="eyebrow">Northwestern University · Computer-Based Testing Center</p>
+<h1>CBT Center Operating Manual</h1>
+<p class="lede">How to run a centralized, proctored, computer-based testing facility, based on ten years of published work by Craig Zilles and colleagues at the University of Illinois and on research from other institutions published between 2016 and 2026.</p>
+<p class="meta">Prepared for Anastasia · October 2026 · About 80 sources, read in full text unless flagged</p>
+</header>
+
+<h3 style="margin-top:0">How to use this manual</h3>
+<p>Every recommendation carries a source tag. Click a tag to jump to the reference, which links to the paper.</p>
+<ul>
+<li><a class="c" href="#r-Z5">Z5</a> tags are papers by Zilles and his co-authors, mostly about the Illinois Computer-Based Testing Facility (CBTF).</li>
+<li><a class="c" href="#r-O14">O14</a> tags are research by other authors.</li>
+<li><a class="c" href="#r-I2">I2</a> tags are institutional policy documents, such as service agreements, standards and center websites.</li>
+<li>Items marked <span class="syn">Synthesis</span> are my own recommendations for Northwestern, drawn from several sources. No single paper states them.</li>
+</ul>
+<p>Northwestern runs on quarters. UC Riverside <a class="c" href="#r-Z7">Z7</a> and UC San Diego <a class="c" href="#r-I2">I2</a> are also quarter-system campuses with PrairieTest-based centers, so they are the closest operational analogs. Illinois is the reference for scale.</p>
+
+<h2 id="quick"><span class="sn">00</span>Key numbers</h2>
+<p>These are the operating parameters the literature agrees on, or where sources differ, the range they report.</p>
+<div class="tbl"><table>
+<thead><tr><th>Parameter</th><th>Recommended value</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>Exam window</td><td>3 days. Use 4 when the window spans a weekend, so every student has at least two weekday options. Illinois is piloting 2-day windows.</td><td><a class="c" href="#r-Z8">Z8</a></td></tr>
+<tr><td>When booking opens</td><td>About 2 weeks before the window. Illinois opens on the Thursday two weeks out. UC Riverside opens every course at once, at 8 am on the Friday before exam week.</td><td><a class="c" href="#r-Z5">Z5</a><a class="c" href="#r-I5">I5</a><a class="c" href="#r-Z7">Z7</a></td></tr>
+<tr><td>Planned load</td><td>No more than 85% of expected seats on any day at Illinois, and no more than 70% at UC Riverside during startup.</td><td><a class="c" href="#r-Z4">Z4</a><a class="c" href="#r-Z7">Z7</a></td></tr>
+<tr><td>Spare seats</td><td>Hold back about 5–10% of machines for failures. Illinois scheduled 86 of 90 seats, and UC Riverside booked 26 of 29.</td><td><a class="c" href="#r-Z5">Z5</a><a class="c" href="#r-Z7">Z7</a></td></tr>
+<tr><td>Slot lengths</td><td>Fixed slots of 50 minutes and 1 hour 50 minutes, starting on the hour. More than 90% of Illinois exams are 50 minutes.</td><td><a class="c" href="#r-Z5">Z5</a><a class="c" href="#r-Z8">Z8</a></td></tr>
+<tr><td>Hours</td><td>About 10–12 hours a day, 7 days a week. Illinois runs about 80 hours a week.</td><td><a class="c" href="#r-Z5">Z5</a><a class="c" href="#r-Z11">Z11</a></td></tr>
+<tr><td>Proctors</td><td>Always at least 2 per room. Two proctors can cover up to about 100 seats; add a third beyond that.</td><td><a class="c" href="#r-Z8">Z8</a><a class="c" href="#r-Z11">Z11</a></td></tr>
+<tr><td>Floor space</td><td>About 12 sq ft per student. The 2018 Illinois lab fit 90 seats in a 35 ft × 60 ft room.</td><td><a class="c" href="#r-I5">I5</a><a class="c" href="#r-Z5">Z5</a></td></tr>
+<tr><td>Question variants</td><td>At least 3–4 problems per exam slot, with randomized parameters.</td><td><a class="c" href="#r-Z14">Z14</a><a class="c" href="#r-Z11">Z11</a></td></tr>
+<tr><td>Cost</td><td>About $2 per exam, not counting space and utilities. Staff are the largest cost.</td><td><a class="c" href="#r-Z5">Z5</a><a class="c" href="#r-Z8">Z8</a></td></tr>
+<tr><td>Accommodations</td><td>More than 98% of accommodated students tested inside the Illinois CBTF, with no extra work for faculty.</td><td><a class="c" href="#r-Z5">Z5</a></td></tr>
+<tr><td>Integrity cases</td><td>Fewer than 0.05% of Illinois reservations led to an actionable violation (2018 onward).</td><td><a class="c" href="#r-Z8">Z8</a></td></tr>
+<tr><td>Booking behavior</td><td>About 80% of students book on the last day of the window, whatever its length. About 47% of reservations are rescheduled.</td><td><a class="c" href="#r-Z8">Z8</a><a class="c" href="#r-Z5">Z5</a></td></tr>
+</tbody></table></div>
+
+<h2 id="model"><span class="sn">01</span>Operating model</h2>
+<p>A testing center works by taking exam logistics away from individual instructors and running them centrally. Instructors provide content and policies. The center handles scheduling, proctoring, accommodations and incident reporting <a class="c" href="#r-Z1">Z1</a><a class="c" href="#r-Z5">Z5</a>.</p>
+
+<h3>The four principles of scalable exam administration</h3>
+<p>Fox and Zilles reduce the model to four rules <a class="c" href="#r-Z11">Z11</a>. Each one removes something that does not scale:</p>
+<ul>
+<li><strong>Not simultaneous.</strong> Students book a time within a multi-day window. Integrity comes from giving each student a different exam, not from seating everyone at once. As an example of the alternative, the paper cites a 1,400-student course that needed 18 classrooms and 18 proctors for one sitting.</li>
+<li><strong>No clarifying questions.</strong> Students flag problems inside the exam software, and instructors review the flags. Proctors therefore do not need course knowledge, and students from many courses can share one room.</li>
+<li><strong>No books, cheat sheets or notes.</strong> No paper of any kind enters or leaves the room. Reference material is delivered digitally inside the exam. The center provides scratch paper and collects it at the end.</li>
+<li><strong>Uniform-length slots.</strong> Standard lengths, typically 1 hour during the term and 2 hours for finals, make scheduling a simple packing problem and keep utilization high.</li>
+</ul>
+
+<h3>Five components every center needs</h3>
+<p>Zilles et al. list five components <a class="c" href="#r-Z6">Z6</a>:</p>
+<ul>
+<li>a physical space with computers</li>
+<li>exam-delivery software</li>
+<li>course-specific content</li>
+<li>proctoring staff</li>
+<li>a scheduling system</li>
+</ul>
+<p>Illinois built its own scheduler at first. Today, PrairieTest (scheduling, check-in, accommodations) together with PrairieLearn or an integrated LMS (delivery) is what UC Riverside, UC San Diego and Illinois use <a class="c" href="#r-Z7">Z7</a><a class="c" href="#r-I2">I2</a><a class="c" href="#r-I5">I5</a>.</p>
+
+<h3>Scope: what belongs in the center</h3>
+<ul>
+<li><strong>Use the center for objectively gradable skills.</strong> Grade open-ended work such as design, critique and long-form writing by hand. Several Illinois courses used the TA time this freed up to bring back team projects and lab reports <a class="c" href="#r-Z6">Z6</a>.</li>
+<li><strong>Courses built around derivations or free-hand drawing</strong> were judged poor fits at UCF <a class="c" href="#r-O1">O1</a>. Document cameras now let students submit handwritten work, which widens the range of courses the center can serve <a class="c" href="#r-I5">I5</a><a class="c" href="#r-Z42">Z42</a>.</li>
+<li><strong>The center is not a drop-in replacement for paper exams.</strong> Instructors told peers: "Your exams (and policies) have to change" <a class="c" href="#r-Z4">Z4</a>.</li>
+<li><strong>Illinois ranks its priorities</strong> as student satisfaction, then instructors, then staff. The reasoning is that unhappy students make instructors unhappy, and instructors then escalate to administrators <a class="c" href="#r-I5">I5</a>.</li>
+</ul>
+
+<h2 id="launch"><span class="sn">02</span>Launch roadmap</h2>
+<p>Every institution in the literature started small and grew as demand proved itself:</p>
+<ul>
+<li><strong>Illinois</strong> opened in 2014 with 49 seats plus 4 reduced-distraction seats <a class="c" href="#r-Z1">Z1</a>. By Fall 2025 its centers ran more than 130,000 exams a semester <a class="c" href="#r-Z12">Z12</a>.</li>
+<li><strong>UC Riverside</strong> began with 29 repurposed PCs and ran more than 6,000 exams in its first two quarters <a class="c" href="#r-Z7">Z7</a>.</li>
+<li><strong>UC Berkeley</strong> piloted one final for about 230 students in shared lab space in Fall 2023. A dedicated 100-seat center opened in August 2026 <a class="c" href="#r-I7">I7</a>.</li>
+</ul>
+
+<h3>Phase 0: Governance and funding</h3>
+<ul>
+<li><strong>Accountability:</strong> appoint one accountable manager, write a mission statement, set a way to request resources, and produce an annual report. These are the National College Testing Association (NCTA) baseline standards <a class="c" href="#r-I1">I1</a>.</li>
+<li><strong>Advisory groups:</strong> form a faculty and student advisory committee <a class="c" href="#r-Z8">Z8</a>.</li>
+<li><strong>Funding:</strong> secure stable central funding.
+  <ul>
+  <li>Illinois began with College of Engineering instructional-innovation funds <a class="c" href="#r-Z1">Z1</a>.</li>
+  <li>Utah's testing center shows what happens otherwise. It depended on fees and on proctoring for make-up and accommodated exams, and when faculty moved quizzes into Canvas in 2020, that demand "disappeared and has not returned" <a class="c" href="#r-I4">I4</a>.</li>
+  </ul></li>
+</ul>
+
+<h3>Phase 1: Pilot</h3>
+<ul>
+<li><strong>Space:</strong> start in a repurposed computer lab. Existing labs already have the right power and network wiring <a class="c" href="#r-Z5">Z5</a>.</li>
+<li><strong>First courses:</strong> start with a few willing, high-enrollment courses.</li>
+<li><strong>Seatings:</strong> offer more seatings than you need. Sparse early seatings "allowed us to catch problems before running the exam with a large group" <a class="c" href="#r-Z1">Z1</a>.</li>
+<li><strong>Content and infrastructure:</strong> do not build both at the same time. Illinois's first-year failure was later-than-planned exams running on less-tested systems <a class="c" href="#r-Z1">Z1</a>.</li>
+<li><strong>Content first:</strong> have faculty write auto-graded questions and run them as homework for a semester before using them on exams <a class="c" href="#r-Z6">Z6</a>. "It is easy to underestimate how much effort it is to develop good question generators" <a class="c" href="#r-Z4">Z4</a>.</li>
+</ul>
+
+<h3>Phase 2: Dedicated lab</h3>
+<ul>
+<li><strong>Exam-only space:</strong> move to space used only for exams. Illinois found sharing space with an open lab unsustainable because of the IT work needed to convert it each time <a class="c" href="#r-Z8">Z8</a>.</li>
+<li><strong>Room size:</strong> size rooms for proctor efficiency (see <a href="#budget">Budget</a>). A 33-seat room costs about three times as much per testing hour as a 100-seat room <a class="c" href="#r-Z8">Z8</a>.</li>
+</ul>
+
+<h3>Phase 3: Scale</h3>
+<ul>
+<li><strong>Booking priority:</strong> returning courses that keep the same schedule come first, then returning courses that want changes, then new courses <a class="c" href="#r-Z8">Z8</a>.</li>
+<li><strong>Expansion deals:</strong> offer partners testing capacity in exchange for space or build-out costs. Illinois added a lab paid for by a department, and a 110-seat lab with the College of Liberal Arts &amp; Sciences <a class="c" href="#r-Z8">Z8</a>.</li>
+<li><strong>Leadership:</strong> split the coordinator role in two as you grow. An assistant director handles planning, faculty support and partnerships, and a coordinator handles daily operations <a class="c" href="#r-Z8">Z8</a>.</li>
+<li><strong>Satellite sites</strong> are possible; Illinois runs 3 seats in Chicago for interns. Securing IT support was the main obstacle <a class="c" href="#r-Z8">Z8</a>.</li>
+</ul>
+
+<h2 id="facility"><span class="sn">03</span>Facility design</h2>
+<p>Illinois's design priorities are sight lines (for proctors and cameras), traffic flow, accessibility, accommodations and utilization. It brings accessibility specialists and the disability office into design from the start <a class="c" href="#r-Z8">Z8</a>.</p>
+
+<h3>Room layout</h3>
+<ul>
+<li><strong>Rows and aisles:</strong> use straight rows so proctors have clear sight lines, with aisles proctors can walk and cross at both ends <a class="c" href="#r-Z5">Z5</a><a class="c" href="#r-I5">I5</a>.</li>
+<li><strong>Screen direction:</strong> UC Riverside first put tables around the walls with monitors facing the center. Taller students could see other screens, so it is moving to rows with every monitor facing the back of the room, plus privacy screens. That change also raises capacity from 29 to 45 seats <a class="c" href="#r-Z7">Z7</a>.</li>
+<li><strong>NCTA standards:</strong> proctors need an unobstructed view of every test-taker. Use dividers and spacing, avoid right-angle seating, and take down informational wall items such as maps or periodic tables <a class="c" href="#r-I1">I1</a>.</li>
+<li><strong>Zones:</strong> put belongings racks at the entrance, with the proctor station dividing a belongings zone from the exam zone. No phones or electronics are allowed in the exam zone <a class="c" href="#r-Z5">Z5</a>.</li>
+<li><strong>Waiting area:</strong> provide a check-in desk and waiting space with seating outside <a class="c" href="#r-I1">I1</a>. Long waits with nowhere to sit were a top complaint at one high-volume center <a class="c" href="#r-O9">O9</a>.</li>
+</ul>
+
+<h3>Workstations</h3>
+<ul>
+<li><strong>Desk space:</strong> allow about 14 × 30 inches in front of the monitor for scratch work. Give each seat a numbered sign and a handheld calculator <a class="c" href="#r-Z5">Z5</a>.</li>
+<li><strong>Privacy filters</strong> go on every display <a class="c" href="#r-Z1">Z1</a><a class="c" href="#r-Z5">Z5</a><a class="c" href="#r-O1">O1</a>.</li>
+<li><strong>Accessible seats:</strong> set aside partitioned reduced-distraction seats that block peripheral vision. Mark wheelchair-accessible and height-adjustable stations so the seating software assigns them first to students who need them <a class="c" href="#r-Z5">Z5</a><a class="c" href="#r-I5">I5</a>.</li>
+<li><strong>Document cameras:</strong> if courses need handwritten work, put a document camera at each station. Check focus and motion blur, the main cause of AI transcription errors in one study <a class="c" href="#r-I5">I5</a><a class="c" href="#r-Z42">Z42</a>.</li>
+</ul>
+
+<h3>Surveillance and upkeep</h3>
+<ul>
+<li><strong>Cameras:</strong> ceiling-mounted panoramic cameras let staff watch suspicious behavior without drawing attention, and keep a record for integrity cases. They cost "a few thousand dollars" <a class="c" href="#r-Z5">Z5</a>. Students were "surprisingly positive" about them <a class="c" href="#r-Z6">Z6</a>.</li>
+<li><strong>Peripherals:</strong> replace keyboards and mice often. Illinois received 27 complaints about "decrepit and unsanitary" peripherals <a class="c" href="#r-Z4">Z4</a>.</li>
+<li><strong>Cleaning:</strong> assign weekly cleaning by block of stations (dust; wipe keyboard, mouse, monitor and table). Stock wipes and sanitizer, and have proctors remove trash during the day <a class="c" href="#r-Z7">Z7</a>.</li>
+</ul>
+
+<h2 id="tech"><span class="sn">04</span>Computers, network and software</h2>
+<div class="panel t-blue">
+<p class="ph">Core rule</p>
+<p>Use computers the institution owns, on a filtered network, in a proctored room. UBC Okanagan rated this setup as the only low-risk option, ahead of on-campus lockdown browsers and Zoom invigilation <a class="c" href="#r-I3">I3</a>.</p>
+</div>
+
+<h3>Workstation configuration (Illinois best practice)</h3>
+<p>These settings come from Illinois guidance <a class="c" href="#r-I5">I5</a>:</p>
+<ul>
+<li><strong>Browser only:</strong> Illinois now runs Windows machines with only a web browser, and delivers every tool through PrairieLearn. Earlier it used a Linux image with MATLAB <a class="c" href="#r-Z5">Z5</a>.</li>
+<li><strong>Accounts:</strong> individual logins, no admin rights and no remote access.</li>
+<li><strong>Removable media:</strong> USB storage and printing are disabled.</li>
+<li><strong>Cleanup:</strong> user data is purged at logout. UC Riverside also runs an hourly wipe of saved files and cached logins <a class="c" href="#r-Z7">Z7</a>.</li>
+</ul>
+
+<h3>Network</h3>
+<ul>
+<li><strong>Egress allow-list only</strong> <a class="c" href="#r-I5">I5</a>:
+  <ul>
+  <li>exam servers and their login and licensing servers</li>
+  <li>DNS/DHCP</li>
+  <li>lab-management systems</li>
+  <li>assistive-technology services</li>
+  </ul>
+  Allowed servers should not offer student logins.</li>
+<li><strong>Isolation:</strong> put the lab on its own subnet or VLAN with its own address range <a class="c" href="#r-I5">I5</a>.</li>
+<li><strong>Example from UC San Diego:</strong> lab machines reach only prairietest.com and prairielearn.com, plus a short allow-list of language documentation <a class="c" href="#r-I2">I2</a>.</li>
+</ul>
+
+<h3>Tie the exam to the reservation</h3>
+<ul>
+<li><strong>Bind exams to bookings:</strong> students once opened Exam B during a slot booked for Exam A. Illinois fixed this by linking the scheduler to the exam server, so a student can open only the exam tied to the current reservation. Staff saw no further digital workarounds after that <a class="c" href="#r-Z5">Z5</a>.</li>
+<li><strong>Two layers of security</strong> <a class="c" href="#r-I6">I6</a>:
+  <ul>
+  <li>The firewall blocks the internet but allows the exam platform.</li>
+  <li>The exam platform knows the center's IP ranges. It blocks non-exam content inside the center and blocks exams outside it.</li>
+  </ul></li>
+<li><strong>Without IP filtering,</strong> students must be checked out every time they leave the room <a class="c" href="#r-I6">I6</a>.</li>
+<li><strong>Without a firewall,</strong> you need more proctors per student <a class="c" href="#r-I6">I6</a>.</li>
+</ul>
+
+<h3>Lockdown browsers are not enough on their own</h3>
+<ul>
+<li><strong>Miami University:</strong> in one study, a lockdown-only section scored like unproctored sections. Video-proctored sections scored 17 points lower <a class="c" href="#r-O14">O14</a>.</li>
+<li><strong>UBC Okanagan</strong> rates a remote lockdown browser as "not better than no invigilation" <a class="c" href="#r-I3">I3</a>.</li>
+<li><strong>UCF</strong> notes that students can photograph the screen <a class="c" href="#r-O2">O2</a>.</li>
+</ul>
+
+<h3>Exam interface and tools</h3>
+<ul>
+<li><strong>Calculators:</strong> provide calculators owned by the center and ban personal ones, because personal calculators "would allow them to bring information into and out of the exam" <a class="c" href="#r-Z4">Z4</a>. Illinois and UC San Diego use the TI-34 MultiView <a class="c" href="#r-Z8">Z8</a><a class="c" href="#r-I2">I2</a>.</li>
+<li><strong>Allowed software is a design decision.</strong> Compilers, calculators and other tools can answer some question types outright <a class="c" href="#r-Z1">Z1</a>. Finnish e-exam rooms called allowed software "one of the most essential aspects" of room design <a class="c" href="#r-O7">O7</a>.</li>
+<li><strong>Test-taking features:</strong> turn on flagging, notes and answer elimination. At Groningen, showing one question per screen improved students' concentration compared with scrolling <a class="c" href="#r-O8">O8</a>.</li>
+<li><strong>Screen layout:</strong> keep scrolling to a minimum and give figures room. Reading on screens costs comprehension, and the cost is largest under time pressure <a class="c" href="#r-O10">O10</a>.</li>
+<li><strong>Accessibility testing:</strong> each term, test the platform and sample items with screen readers (JAWS, NVDA, VoiceOver). Make sure the lockdown configuration does not block approved assistive technology. Automated checkers miss problems that manual testing finds <a class="c" href="#r-O23">O23</a>.</li>
+</ul>
+
+<h2 id="sched"><span class="sn">05</span>Scheduling and capacity</h2>
+
+<h3>Windows and slots</h3>
+<ul>
+<li><strong>Window length:</strong> use 3-day windows, or 4 days when the window spans a weekend. Illinois shortened its windows from 5 days to 3 and is now piloting 2-day windows, because PrairieTest makes extensions easy <a class="c" href="#r-Z8">Z8</a>. UCF used 3-day Wednesday–Friday windows for quizzes and exams <a class="c" href="#r-O3">O3</a>.</li>
+<li><strong>Slots:</strong> start slots on the hour, at two lengths: 50 minutes and 1 hour 50 minutes <a class="c" href="#r-Z4">Z4</a>. UC San Diego caps tests at 45 minutes in weeks 1–10 and 110 minutes in finals week <a class="c" href="#r-I2">I2</a>.</li>
+<li><strong>Booking:</strong> open bookings about 2 weeks ahead. Send a confirmation email at booking and a reminder on exam day <a class="c" href="#r-Z5">Z5</a>.</li>
+<li><strong>Rescheduling:</strong> let students reschedule up to the start of their slot <a class="c" href="#r-Z4">Z4</a>. UC San Diego allows changes until 10 minutes before the start and does not take walk-ins <a class="c" href="#r-I2">I2</a>.</li>
+<li><strong>Staggering:</strong> stagger the last day of each course's window. When every course ended on Friday, Fridays filled and Mondays sat empty <a class="c" href="#r-Z1">Z1</a><a class="c" href="#r-Z7">Z7</a><a class="c" href="#r-Z8">Z8</a>.</li>
+</ul>
+
+<h3>Expect students to book late</h3>
+<ul>
+<li><strong>Last-day crowding:</strong> about 80% of students book on the window's last day, regardless of how long the window is <a class="c" href="#r-Z8">Z8</a>. Illinois's 2015–16 data showed about half <a class="c" href="#r-Z3">Z3</a>. Students prefer afternoons and Thursdays and Fridays (but not Friday evenings) <a class="c" href="#r-Z2">Z2</a>.</li>
+<li><strong>Scores fall across the window.</strong> The average drop is about 0.4 SD, roughly half a letter grade. Controlling for student ability barely changes this, so it reflects when weaker or less-prepared students choose to test, not leaked answers. That makes late booking a signal you could use to target support <a class="c" href="#r-Z13">Z13</a>.</li>
+<li><strong>Reminders:</strong> have instructors send two. The first goes out when booking opens ("schedule early"), the second a day or two into the window ("schedule very soon") <a class="c" href="#r-Z7">Z7</a>.</li>
+</ul>
+
+<h3>Capacity planning</h3>
+<ul>
+<li><strong>Planned load:</strong> plan to no more than 85% of expected seats per day <a class="c" href="#r-Z4">Z4</a>, or 70% while you are starting up <a class="c" href="#r-Z7">Z7</a>. Keep spare machines free for failures.</li>
+<li><strong>Forecasting:</strong> forecast demand with a booking model. Illinois's model had about half the error of assuming uniform demand (7.2% vs 14.5% mean absolute error). Use the forecast to staff proctors for busy periods <a class="c" href="#r-Z2">Z2</a>.
+  <ul><li>PrairieTest's usage predictions ignore accommodation seats, so they run optimistic when exclusive seats are set aside <a class="c" href="#r-I6">I6</a>.</li></ul></li>
+<li><strong>Course requests:</strong> collect each course's exam plan a term ahead and lock the schedule at the start of the term <a class="c" href="#r-I5">I5</a><a class="c" href="#r-I2">I2</a>. UC San Diego reports that "demand … exceeds what is available" <a class="c" href="#r-I2">I2</a>.</li>
+<li><strong>Weekly load check:</strong> UC Riverside's coordinator checks that weekly load stays at or below 70% and negotiates exam moves when it doesn't <a class="c" href="#r-Z7">Z7</a>.</li>
+<li><strong>Finals:</strong> extend hours (UC San Diego runs as long as 7 am–11 pm) <a class="c" href="#r-I2">I2</a>. Allow walk-ins for no-show seats; at Illinois students wait up to 30 minutes, which is not added to exam time <a class="c" href="#r-I5">I5</a>.</li>
+</ul>
+
+<h3>What raises seat demand</h3>
+<div class="tbl"><table>
+<thead><tr><th>Driver</th><th>Effect</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>Cheap testing</td><td>Courses test more once exams are easy to run. One example went from about 6 to about 9 exam hours per semester.</td><td><a class="c" href="#r-Z5">Z5</a></td></tr>
+<tr><td>Second-chance exams, 90% grade cap</td><td>38% of students retook</td><td><a class="c" href="#r-Z29">Z29</a></td></tr>
+<tr><td>Partial replacement with insurance</td><td>49% retook. Adding a required zero-credit homework before the retake brought this down to 34%.</td><td><a class="c" href="#r-Z29">Z29</a></td></tr>
+<tr><td>90-10 policy (90% of the better score + 10% of the worse)</td><td>B students: 32% retook (16% under the 90% cap). C students: 64% retook (50% under the cap).</td><td><a class="c" href="#r-Z30">Z30</a></td></tr>
+<tr><td>Frequent exams with second chances</td><td>More than 70% took the second-chance exam, including students who had scored high</td><td><a class="c" href="#r-O26">O26</a></td></tr>
+<tr><td>More frequent, shorter exams</td><td>The same total seat-hours, but more sittings and check-ins</td><td><a class="c" href="#r-Z34">Z34</a></td></tr>
+<tr><td>Online lecture sections</td><td>Every online student still needs an in-person exam seat</td><td><a class="c" href="#r-Z40">Z40</a></td></tr>
+</tbody></table></div>
+<p>Retakes cluster after hard exams; parts with low first-attempt averages drew the most retakers <a class="c" href="#r-Z37">Z37</a>.</p>
+<p><span class="syn">Synthesis</span> Stagger first-chance and second-chance weeks across courses. Students in two retake courses at once reported quizzes every week <a class="c" href="#r-Z33">Z33</a>.</p>
+
+<h3>Class-time release</h3>
+<ul>
+<li><strong>Illinois requires a release from class</strong> equal to the exam's length whenever the exam happens outside class. Options: cancel a class, cancel quiz sections, make a session optional, or add credit hours <a class="c" href="#r-I5">I5</a>.</li>
+<li><span class="syn">Synthesis</span> Check Northwestern's rules on out-of-class exams and adopt a matching rule before launch.</li>
+</ul>
+
+<h2 id="staff"><span class="sn">06</span>Staffing and training</h2>
+<p>Staff are the largest operating cost <a class="c" href="#r-Z5">Z5</a> and the main source of faculty confidence. "If instructors and students are not confident in the results and integrity of exams… the instructors will not use the center" <a class="c" href="#r-Z7">Z7</a>.</p>
+
+<div class="tbl"><table>
+<thead><tr><th>Role</th><th>Responsibilities</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>Assistant director</td><td>Long-term planning, faculty support and campus partnerships. Takes input from the faculty/student advisory committee.</td><td><a class="c" href="#r-Z8">Z8</a></td></tr>
+<tr><td>Coordinator</td><td>Daily operations, scheduling and exception handling. Prepares integrity allegations so faculty only need to approve them.</td><td><a class="c" href="#r-Z5">Z5</a><a class="c" href="#r-Z8">Z8</a></td></tr>
+<tr><td>Office support specialists (full-time)</td><td>Run training, the shared inbox and accommodation letters. Spend about 45% of their time proctoring. Supervise student committees.</td><td><a class="c" href="#r-Z8">Z8</a></td></tr>
+<tr><td>Lead proctors</td><td>Run sessions, handle incidents and compile incident reports</td><td><a class="c" href="#r-Z5">Z5</a><a class="c" href="#r-I5">I5</a></td></tr>
+<tr><td>Hourly proctors</td><td>Check-in, monitoring and room upkeep. Illinois employs about 60.</td><td><a class="c" href="#r-Z8">Z8</a></td></tr>
+<tr><td>IT specialist (part-time)</td><td>Machine images, network filtering and hardware swaps</td><td><a class="c" href="#r-Z5">Z5</a></td></tr>
+<tr><td>Faculty leads</td><td>Advocacy, policy and onboarding peers. Illinois started with two tenured faculty leads; UC Riverside used a teaching-faculty facilitator.</td><td><a class="c" href="#r-Z5">Z5</a><a class="c" href="#r-Z7">Z7</a></td></tr>
+</tbody></table></div>
+
+<h3>Hiring proctors</h3>
+<ul>
+<li><strong>Room coverage:</strong> always staff two proctors, so one can watch the room while the other handles a problem or takes a break <a class="c" href="#r-Z5">Z5</a><a class="c" href="#r-Z7">Z7</a>.</li>
+<li><strong>Shift minimum:</strong> require at least 6 hours a week. Illinois calls this "engineered scarcity": proctors trade and pick up shifts, so open shifts fill quickly <a class="c" href="#r-Z8">Z8</a>.</li>
+<li><strong>Staff mix:</strong> aim for about 80% undergraduates and 20% graduate students. Graduate students cover the weeks before breaks and campus events when undergraduates are unavailable <a class="c" href="#r-Z8">Z8</a>.</li>
+<li><strong>Undergraduates over graduate students:</strong> UC Riverside found graduate-student proctors left for TA, research or grading jobs well into the term. It plans to hire undergraduates from outside computer science, since CS undergraduates may be enrolled in tested courses <a class="c" href="#r-Z7">Z7</a>.</li>
+<li><strong>Proctors who also test in the center</strong> are allowed at Illinois under three conditions <a class="c" href="#r-Z8">Z8</a>:
+  <ul>
+  <li>They file an exam-disclosure form.</li>
+  <li>They do not work during their own exam windows.</li>
+  <li>A violation triggers an integrity investigation.</li>
+  </ul></li>
+<li><strong>Confidentiality and access (NCTA):</strong> all staff sign confidentiality and conflict-of-interest agreements. Student staff should not have access to secure materials or passwords <a class="c" href="#r-I1">I1</a>.</li>
+<li><strong>Turnover:</strong> about one-third of proctors are new each year <a class="c" href="#r-Z8">Z8</a>.</li>
+<li><strong>What makes a good proctor:</strong> personable, respectful of different needs, punctual, quick to solve problems, and confident redirecting students <a class="c" href="#r-Z7">Z7</a>.</li>
+</ul>
+
+<h3>Training and supervision</h3>
+<ul>
+<li><strong>Staged training program</strong> <a class="c" href="#r-Z8">Z8</a>:
+  <ol>
+  <li>Training videos with practice.</li>
+  <li>A mock student experience, in which new proctors take an orientation quiz in the lab.</li>
+  <li>A shift shadowing full-time staff.</li>
+  </ol>
+  Illinois trained about 40 proctors in under 2 weeks this way. Under the old peer-shadowing model, training 20 took three times as long.</li>
+<li><strong>Annual evaluation:</strong> observe each proctor for one shift per semester, followed by a one-on-one review. "Proctors are more attentive… when an authority figure is present" <a class="c" href="#r-Z8">Z8</a>.</li>
+<li><strong>Mock exam:</strong> UBC Okanagan recommends a rehearsal in which half the trainees play students <a class="c" href="#r-I3">I3</a>.</li>
+<li><strong>Weekly proctor briefing:</strong> which courses are testing, on what media, any special allowances, and expected headcount <a class="c" href="#r-Z7">Z7</a>.</li>
+<li><strong>Urgent issues</strong> such as illness or a failed keyboard or monitor go to a Slack channel shared by proctors, the facilitator and IT <a class="c" href="#r-Z7">Z7</a>.</li>
+<li><strong>Proctor conduct:</strong> never comment on test content <a class="c" href="#r-I1">I1</a>. "Do not put words in the professor's mouth" <a class="c" href="#r-I6">I6</a>.</li>
+</ul>
+
+<h2 id="session"><span class="sn">07</span>Running a session</h2>
+<p>This is a composite procedure drawn from Illinois, UC Riverside, UC San Diego, PrairieTest and NCTA practice. The steps are in the order they happen.</p>
+
+<h3>Before students arrive</h3>
+<ol class="steps">
+<li>Inspect every station <a class="c" href="#r-I2">I2</a>. Confirm machines have finished resetting <a class="c" href="#r-Z7">Z7</a>.</li>
+<li>Pick this session's scratch-paper color.
+  <ul>
+  <li>Illinois uses light pastel paper and changes the color during the day, so outside paper stands out <a class="c" href="#r-Z5">Z5</a>.</li>
+  <li>After students copied colored paper, Illinois began varying the color each hour in an unpredictable order <a class="c" href="#r-Z19">Z19</a><a class="c" href="#r-Z8">Z8</a>.</li>
+  </ul></li>
+<li>Review the briefing: exams in this slot, any approved note sheets, and expected headcount <a class="c" href="#r-Z7">Z7</a><a class="c" href="#r-Z5">Z5</a>.</li>
+</ol>
+
+<h3>Check-in</h3>
+<ol class="steps">
+<li><strong>Arrival:</strong> students arrive 10–15 minutes early <a class="c" href="#r-I5">I5</a>.</li>
+<li><strong>Identity:</strong> check photo ID against the photo in the proctor interface, then swipe the card into the scheduler <a class="c" href="#r-Z5">Z5</a>. Illinois is piloting a photo taken at check-in to deter impersonation <a class="c" href="#r-Z8">Z8</a>.</li>
+<li><strong>Belongings:</strong> phones, smartwatches, fitness trackers, earbuds and personal calculators go into bags on the racks <a class="c" href="#r-I5">I5</a><a class="c" href="#r-Z7">Z7</a>.
+  <ul>
+  <li>Students roll up their sleeves for an arm check. Writing on the body is a known method <a class="c" href="#r-I5">I5</a><a class="c" href="#r-Z8">Z8</a>.</li>
+  <li>Hats come off or are worn backwards <a class="c" href="#r-I5">I5</a>. UC Riverside also has students remove hoodies and watches <a class="c" href="#r-Z7">Z7</a>.</li>
+  </ul></li>
+<li><strong>Seating:</strong> the software assigns a seat. Students taking the same exam sit apart. When the room is light, the software leaves empty seats between students <a class="c" href="#r-Z5">Z5</a><a class="c" href="#r-Z11">Z11</a>.</li>
+<li><strong>Scratch paper:</strong> hand out two sheets <a class="c" href="#r-I5">I5</a>. Nothing may be written on them until the exam starts; students had been copying notes from phones while proctors were busy with check-in <a class="c" href="#r-Z8">Z8</a>.</li>
+</ol>
+<p><strong>Late arrivals:</strong> no check-in more than 10 minutes after the start, and no added time <a class="c" href="#r-I5">I5</a>. UC San Diego adds no time when ID problems delay the start <a class="c" href="#r-I2">I2</a>.</p>
+
+<h3>During the exam</h3>
+<ul>
+<li><strong>Walk-throughs:</strong> walk the aisles at least every 10–15 minutes <a class="c" href="#r-I1">I1</a>. Watch screens for extra browser tabs <a class="c" href="#r-Z7">Z7</a>.</li>
+<li><strong>Suspicious behavior:</strong> review camera footage. The exam software also lets students report others' behavior anonymously <a class="c" href="#r-Z5">Z5</a>.</li>
+<li><strong>Bathroom policy:</strong>
+  <ul>
+  <li>50-minute exams: students may leave but may not come back <a class="c" href="#r-Z8">Z8</a>. Illinois's no-re-entry policy cut bathroom exits by more than 80%.</li>
+  <li>Longer exams: one student out at a time, pockets emptied on the way out and back in <a class="c" href="#r-I5">I5</a>.</li>
+  <li>Students with a break accommodation are exempt.</li>
+  </ul></li>
+<li><strong>Record keeping:</strong> document every irregularity <a class="c" href="#r-I1">I1</a>.</li>
+</ul>
+
+<h3>Ending the session</h3>
+<ul>
+<li><strong>Departure:</strong> students leave as they finish. Students with extended time continue into the next hour <a class="c" href="#r-Z11">Z11</a>.</li>
+<li><strong>Scratch paper</strong> never leaves the room; it goes into recycling bins at the exit <a class="c" href="#r-I5">I5</a>.</li>
+<li><strong>Problem reports:</strong> students must file any problem with a proctor before leaving. A student who leaves without filing "forfeited their rights to complain about the exam" <a class="c" href="#r-Z5">Z5</a><a class="c" href="#r-I5">I5</a>.</li>
+<li><strong>Reset:</strong> remove trash and reset the stations <a class="c" href="#r-Z7">Z7</a>.</li>
+</ul>
+
+<h2 id="exceptions"><span class="sn">08</span>Exceptions and incidents</h2>
+<p>At Illinois, about 1% of a large class (5–10 students) miss an exam. Without a standard procedure, those few students take up a disproportionate share of staff time <a class="c" href="#r-Z5">Z5</a>. Every case below should follow a written rule that proctors can apply without calling the instructor.</p>
+<div class="tbl"><table>
+<thead><tr><th>Situation</th><th>Action</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>One machine fails</td><td>Move the student to a spare machine, add 5 minutes, and mark the machine broken in the scheduler</td><td><a class="c" href="#r-Z5">Z5</a></td></tr>
+<tr><td>Brief connectivity loss</td><td>Extend that student's end time</td><td><a class="c" href="#r-I6">I6</a></td></tr>
+<tr><td>Outage before the exam opens</td><td>Contact the instructor, or delete the reservation so the student can rebook</td><td><a class="c" href="#r-I6">I6</a></td></tr>
+<tr><td>Outage across the facility during the exam</td><td>Stop the attempt, let everyone in that slot reschedule, and send instructors the list of affected students. Faculty usually reset the exam so the student gets a fresh random version. PrairieTest's guidance is to dismiss the student without deleting the reservation and email the instructor with details and screenshots.</td><td><a class="c" href="#r-Z5">Z5</a><a class="c" href="#r-I6">I6</a></td></tr>
+<tr><td>Missed reservation, window still open</td><td>A proctor deletes the reservation and the student rebooks. Track missed reservations per student to spot abuse.</td><td><a class="c" href="#r-Z5">Z5</a><a class="c" href="#r-I5">I5</a></td></tr>
+<tr><td>Missed reservation, window closed</td><td>The instructor decides. Options: excuse the exam, give a take-home, have a TA proctor over Zoom, or grant a PrairieTest override that extends the window. In 2018 Illinois proctors could grant a one-day late period, which fewer than 0.5% of exams used.</td><td><a class="c" href="#r-I5">I5</a><a class="c" href="#r-Z5">Z5</a></td></tr>
+<tr><td>Disruption cancels sessions</td><td>UC San Diego recreates the sessions on the next available days and may extend windows by up to 3 business days</td><td><a class="c" href="#r-I2">I2</a></td></tr>
+<tr><td>Course set the wrong dates or a question is broken</td><td>Bind each exam to the scheduler with a visual confirmation step for the course. Each course names technical contacts for proctors to reach. Fast fixes matter, because early takers find the bugs.</td><td><a class="c" href="#r-Z5">Z5</a></td></tr>
+<tr><td>Student questions an item's content</td><td>Direct the student to the in-exam "report an issue" button. Proctors do not interpret questions.</td><td><a class="c" href="#r-I6">I6</a><a class="c" href="#r-Z11">Z11</a></td></tr>
+<tr><td>Student has a chronic condition that flares up</td><td>Encourage booking early in the window so the student can reschedule themselves. A flare-up that outlasts the window needs a faculty exception.</td><td><a class="c" href="#r-Z5">Z5</a></td></tr>
+<tr><td>Major technical failure</td><td>Follow a written protocol: move the student to another machine or to paper, and add time</td><td><a class="c" href="#r-O8">O8</a></td></tr>
+</tbody></table></div>
+<p>An incident report records the student's account, the proctor's observations and the actions taken, and goes to the instructor <a class="c" href="#r-Z5">Z5</a>.</p>
+<p>Two process rules from UC San Diego <a class="c" href="#r-I2">I2</a>:</p>
+<ul>
+<li>Instructors must link each test by close of business the day before the window opens.</li>
+<li>Instructors must pilot every test in the facility; Mondays and Tuesdays are the quietest days to do it.</li>
+</ul>
+
+<h2 id="access"><span class="sn">09</span>Accommodations</h2>
+<div class="panel t-green">
+<p class="ph">Why this matters</p>
+<p>Fox and Zilles describe a "proctoring crisis":</p>
+<ul>
+<li>Disability testing offices were designed for a small population. The paper cites reports that about 40% of Stanford students now identify as having a disability.</li>
+<li>At Illinois and Berkeley, the CBTF handles nearly all exam accommodations. The only work needed from course staff or the disability office is entering the accommodations into the scheduler <a class="c" href="#r-Z11">Z11</a>.</li>
+</ul>
+</div>
+
+<h3>Workflow</h3>
+<ul>
+<li><strong>Registering the letter:</strong> the student brings their accommodation letter once per semester. Staff register it in the scheduler, and it covers every course that uses the center <a class="c" href="#r-Z5">Z5</a><a class="c" href="#r-I5">I5</a>.
+  <ul><li>Illinois requires the letter at least 5 business days before the exam. Registration is not retroactive, so existing reservations must be re-booked <a class="c" href="#r-I5">I5</a>.</li></ul></li>
+<li><strong>Extended time</strong> (typically 1.5× or 2×) is handled automatically: students book longer slots. Students who need a reduced-distraction setting are routed to partitioned seats <a class="c" href="#r-Z5">Z5</a>.</li>
+<li><strong>What Illinois supports</strong> <a class="c" href="#r-I5">I5</a>:
+  <ul>
+  <li>extended time and breaks</li>
+  <li>reduced distraction</li>
+  <li>height-adjustable seating</li>
+  <li>calculators</li>
+  <li>text-to-speech</li>
+  <li>food and drink in designated areas</li>
+  <li>restroom breaks</li>
+  </ul>
+  Staff look for an in-center option before referring a student to the separate disability testing center.</li>
+<li><strong>Seat rules in PrairieTest</strong> <a class="c" href="#r-I6">I6</a>:
+  <ul>
+  <li>Each accommodation sets a seat requirement: none, optional or required.</li>
+  <li>Seat groups can be marked exclusive to an accommodation.</li>
+  <li>The system fills regular seats first, which keeps booths free for students who need them.</li>
+  </ul></li>
+<li><strong>Privacy:</strong> store only operational outcomes (for example "1.5× time, reduced distraction"), never diagnoses. Keep course-staff visibility off by default <a class="c" href="#r-I6">I6</a>. Accommodations cost the student nothing and stay confidential <a class="c" href="#r-I1">I1</a>.</li>
+<li><strong>Alternative setup:</strong> UC San Diego runs accommodated exams at a separate site with a separate scheduler, and students book at least 3 days ahead <a class="c" href="#r-I2">I2</a>.</li>
+<li><span class="syn">Synthesis</span> Bring AccessibleNU into the design from the start. Agree on how letters reach the center, the deadline, and which accommodations the center handles versus refers.</li>
+</ul>
+
+<h3>Plan extended-time capacity from actual use</h3>
+<ul>
+<li><strong>SUNY Oswego</strong> <a class="c" href="#r-O21">O21</a>:
+  <ul>
+  <li>54.6% of accommodated exams finished within standard time.</li>
+  <li>On average, students used 60.4% of their extended allotment.</li>
+  </ul></li>
+<li><strong>Two Canadian universities</strong> <a class="c" href="#r-O22">O22</a>:
+  <ul>
+  <li>Students were granted about 1.6× time and used about 1.16–1.18×.</li>
+  <li>99.1% of exams finished within 2×.</li>
+  </ul>
+  The authors warn against cutting allotments across the board: "Just because one does not use it does not mean that one does need it."</li>
+<li><span class="syn">Synthesis</span> Plan average seat-hours from logged usage, but size peak-week reduced-distraction capacity to the full allotments. Share usage data with the disability office, not with instructors.</li>
+</ul>
+
+<h3>Universal design options</h3>
+<ul>
+<li><strong>Time limits:</strong> Gernsbacher et al. argue for removing time limits on tests that measure knowledge rather than speed. They note that affluent students are about three times more likely to receive extended time <a class="c" href="#r-O20">O20</a>.
+  <ul><li>This is in tension with uniform-length slots <a class="c" href="#r-Z11">Z11</a>. A workable middle ground is to have faculty set a time that most students finish comfortably. Illinois's guideline is that most students should finish a 50-minute exam in 40–50 minutes <a class="c" href="#r-I5">I5</a>.</li></ul></li>
+<li><strong>Noise:</strong> earplugs are available to everyone <a class="c" href="#r-Z5">Z5</a>.
+  <ul><li>Earmuffs can increase anxiety, because students hear their own breathing. Illinois now offers background audio (waves, rain) over headphones at reduced-distraction seats and is considering offering it to everyone <a class="c" href="#r-Z8">Z8</a>.</li></ul></li>
+</ul>
+
+<h2 id="integrity"><span class="sn">10</span>Academic integrity</h2>
+
+<h3>What the evidence says</h3>
+<ul>
+<li><strong>Proctoring matters, and its absence costs more over time.</strong>
+  <ul>
+  <li>The score advantage on unproctored quizzes grew from about 0 to about 7 percentage points over one semester, and students practiced less for them <a class="c" href="#r-Z19">Z19</a>.</li>
+  <li>In one online course, video-proctored tests scored 17 points lower than unproctored ones <a class="c" href="#r-O14">O14</a>.</li>
+  <li>Across studies, 44.7% of students admit cheating on online exams <a class="c" href="#r-O15">O15</a>.</li>
+  </ul></li>
+<li><strong>Generative AI makes unsupervised summative exams hard to defend.</strong>
+  <ul>
+  <li>94% of GPT-4 answers submitted to real take-home exams went undetected, and they outscored real students <a class="c" href="#r-O18">O18</a>.</li>
+  <li>GPT-4 passed 92.9% of multiple-choice exams in a 53-study review <a class="c" href="#r-O19">O19</a>.</li>
+  <li>Plagiarism in an intro CS course shifted to ChatGPT-style answers and was associated with learning loss <a class="c" href="#r-Z26">Z26</a>.</li>
+  <li>Unproctored online exam scores ran about g = 0.40 above proctored scores and correlated less tightly with ability <a class="c" href="#r-O16">O16</a><a class="c" href="#r-O17">O17</a>.</li>
+  </ul></li>
+<li><strong>Asynchronous exams in a proctored center work when questions are randomized.</strong>
+  <ul>
+  <li>Asynchronous students gained 3.05 points over synchronous ones, and randomized questions showed significantly less advantage <a class="c" href="#r-Z18">Z18</a>.</li>
+  <li>Students who had advance information about the questions gained 12.8 points when every student got the same question generator. The gain fell to 2.1 points with two generators per slot and 1.5 points with four <a class="c" href="#r-Z14">Z14</a>.</li>
+  <li>One course gave the same or very similar questions to every student. Students who tested earlier scored 3.66 points lower than later testers <a class="c" href="#r-Z9">Z9</a>.</li>
+  </ul></li>
+<li><strong>Delivery mode makes little difference when proctoring is strong (before generative AI).</strong> The testing center, in-person bring-your-own-device (BYOD) and Zoom-proctored BYOD gave statistically equivalent scores. These setups used ratios of about 20–45 students per proctor <a class="c" href="#r-Z24">Z24</a><a class="c" href="#r-Z25">Z25</a>.
+  <ul><li>The authors expect AI to become the main cheating method, especially on coding questions <a class="c" href="#r-Z24">Z24</a>.</li></ul></li>
+<li><strong>Actual violations in a well-run center are rare:</strong> fewer than 0.05% of Illinois reservations <a class="c" href="#r-Z8">Z8</a>. The most common methods <a class="c" href="#r-Z5">Z5</a><a class="c" href="#r-Z8">Z8</a>:
+  <ul>
+  <li>phones or smartwatches</li>
+  <li>outside paper or writing on the body</li>
+  <li>carrying notes out for later test-takers</li>
+  </ul></li>
+</ul>
+
+<h3>Layered controls</h3>
+<div class="tbl"><table>
+<thead><tr><th>Layer</th><th>Control</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>Environment</td><td>Machines the center owns, an allow-list network, and each exam bound to its reservation</td><td><a class="c" href="#r-Z5">Z5</a><a class="c" href="#r-I5">I5</a></td></tr>
+<tr><td>Identity</td><td>Photo ID checked against the system photo, plus a card swipe. Illinois is piloting a check-in photo.</td><td><a class="c" href="#r-Z5">Z5</a><a class="c" href="#r-Z8">Z8</a></td></tr>
+<tr><td>Materials</td><td>No paper in or out. Scratch paper color rotates unpredictably. Nothing written before the start. Calculators belong to the center.</td><td><a class="c" href="#r-Z8">Z8</a><a class="c" href="#r-Z19">Z19</a><a class="c" href="#r-Z4">Z4</a></td></tr>
+<tr><td>Seating</td><td>Assigned at random. Neighbors take different exams. Finnish e-exam rooms also assign the computer by lottery so friends cannot book adjacent seats.</td><td><a class="c" href="#r-Z5">Z5</a><a class="c" href="#r-O7">O7</a></td></tr>
+<tr><td>Content</td><td>Question generators plus pools of at least 3–4 problems per slot</td><td><a class="c" href="#r-Z14">Z14</a></td></tr>
+<tr><td>Monitoring</td><td>Two proctors, walk-throughs every 10–15 minutes, cameras, and anonymous reports from students</td><td><a class="c" href="#r-Z5">Z5</a><a class="c" href="#r-I1">I1</a></td></tr>
+<tr><td>Messaging</td><td>A start-screen warning that spells out consequences. A firm warning reduced cheating; honor codes did not.</td><td><a class="c" href="#r-O15">O15</a></td></tr>
+<tr><td>Analytics</td><td>After each window, check the score trend by booking time. Averages that rise or stay flat across the window "may be an indicator of collaborative cheating due to insufficient randomization."</td><td><a class="c" href="#r-I5">I5</a><a class="c" href="#r-Z13">Z13</a></td></tr>
+</tbody></table></div>
+
+<h3>Case handling</h3>
+<ul>
+<li><strong>Illinois:</strong> the head proctor compiles the evidence (proctor notes, communications, camera footage). An administrator approves it and files it in the campus system. Faculty are expected to pursue cases the center submits <a class="c" href="#r-I5">I5</a>. Faculty only approve and submit <a class="c" href="#r-Z5">Z5</a>.</li>
+<li><strong>UC San Diego:</strong> incident reports go to the instructor, who decides whether to refer the case <a class="c" href="#r-I2">I2</a>.</li>
+<li><strong>Detection tools:</strong> do not build tools that judge whether an individual student used AI, and do not rely on after-the-fact AI detection <a class="c" href="#r-Z26">Z26</a><a class="c" href="#r-O18">O18</a>.</li>
+<li><strong>Looking ahead:</strong> Zilles et al. propose "Bayesian grading." It combines trusted (proctored) and untrusted scores, and asks for extra proctored sittings only when the two disagree. In simulation, fewer than 7% of non-cheating students needed more than one trusted assessment. This is a position paper using simulated data <a class="c" href="#r-Z39">Z39</a>.</li>
+<li><strong>Balance:</strong> keep security from feeling hostile. Some students compared the Illinois CBTF to "Guantanamo Bay" and complained of proctors who "stare." The authors want the center "to appear more welcoming without sacrificing effectiveness" <a class="c" href="#r-Z4">Z4</a>.</li>
+</ul>
+
+<h2 id="design"><span class="sn">11</span>Exam design guidance for faculty</h2>
+<p>The center's integrity and fairness depend on course content, so the center should publish this guidance and check that courses follow it. In 2018 Illinois said it needed "a better job of ensuring that instructors adopt best practices" <a class="c" href="#r-Z4">Z4</a>.</p>
+
+<h3>Question pools and generators</h3>
+<ul>
+<li><strong>Pool size:</strong> use parameterized generators and draw each slot from a pool. "Four is a good pool size … although a pool size of three is also likely to be effective" <a class="c" href="#r-Z14">Z14</a>.</li>
+<li><strong>Parameters alone are not enough.</strong> Randomizing only the parameters of a single question does not work once students know the question <a class="c" href="#r-Z14">Z14</a>.</li>
+<li><strong>Keep some questions exam-only.</strong> Questions students had already seen as homework scored 5–11 points higher than unseen ones <a class="c" href="#r-Z23">Z23</a>.</li>
+<li><strong>Put the most variety where the stakes are highest.</strong> Long, hard, heavily weighted questions with few variants showed the largest unproctored advantage <a class="c" href="#r-Z19">Z19</a>.</li>
+<li><strong>Building variants quickly</strong> <a class="c" href="#r-Z23">Z23</a><a class="c" href="#r-Z22">Z22</a>:
+  <ul>
+  <li>For equivalent variants, rename variables or functions, or add or remove a function header.</li>
+  <li>For variants that test transfer, change data types, constants or polarity.</li>
+  <li>Avoid reordering function arguments.</li>
+  <li>Removing the function header as the only change is a weak deterrent, because a copied answer can still be pasted in.</li>
+  </ul></li>
+<li><strong>Authoring time:</strong> a parameterized question takes from 30 minutes to 20+ hours to write. Writing 8–15 versions of a long programming question took 5–10 times the effort of a single version <a class="c" href="#r-Z1">Z1</a>. Build banks over several terms and reuse them <a class="c" href="#r-Z6">Z6</a>.</li>
+</ul>
+
+<h3>Calibration and fairness</h3>
+<ul>
+<li><strong>Before first use:</strong> trial new generators as homework. Homework difficulty predicted exam difficulty within about 5 points <a class="c" href="#r-Z16">Z16</a>.</li>
+<li><strong>After every exam, check that each generator behaves uniformly.</strong> 5.3% of 378 generators had parameter values that changed difficulty. Fix them by removing the bad value, splitting the generator, or narrowing a parameter's range <a class="c" href="#r-Z17">Z17</a>.</li>
+<li><strong>Track statistics per variant.</strong> In medical item-generation research, 21 of 46 models had variants whose difficulty differed by 0.15 or more <a class="c" href="#r-O33">O33</a>.</li>
+<li><strong>Rebalance pools using last term's data.</strong>
+  <ul>
+  <li>Variant draws shifted a student's score by a few points at most: about 5 points worst case, under half a letter grade <a class="c" href="#r-Z21">Z21</a>.</li>
+  <li>Optionally, reject generated exams whose predicted difficulty is an outlier for any ability band. This halved the spread in difficulty with negligible security loss <a class="c" href="#r-Z15">Z15</a>.</li>
+  </ul></li>
+<li><strong>Publish what pools cover.</strong> High-level descriptions of each variant helped students study and reduced the advantage of insider information <a class="c" href="#r-Z20">Z20</a>. Fairness complaints came mostly from struggling students, not from students who drew harder variants <a class="c" href="#r-Z20">Z20</a>.</li>
+<li><strong>Illinois item-statistics targets</strong> <a class="c" href="#r-I5">I5</a>:
+  <ul>
+  <li>question means between 50% and 90%</li>
+  <li>discrimination above 20%</li>
+  <li>most students finishing a 50-minute exam in 40–50 minutes</li>
+  </ul></li>
+<li><strong>Item review</strong> <a class="c" href="#r-O29">O29</a><a class="c" href="#r-O3">O3</a>:
+  <ul>
+  <li>Review items with discrimination below 0.10.</li>
+  <li>Revise distractors that fewer than 5% of students choose.</li>
+  <li>Expect flaws: 71% of faculty-written items in one study had at least one.</li>
+  <li>Have a second person verify every item.</li>
+  </ul></li>
+<li><strong>Items generated by AI</strong> need expert review before use and statistics after use <a class="c" href="#r-O32">O32</a><a class="c" href="#r-O31">O31</a>.
+  <ul>
+  <li>In one high-stakes exam, GPT-4o items were easier and less reliable, and 11 had multiple correct answers or none <a class="c" href="#r-O32">O32</a>.</li>
+  <li>Template-based item generation that experts reviewed matched the quality of traditional items <a class="c" href="#r-O30">O30</a>.</li>
+  </ul></li>
+</ul>
+
+<h3>Format and delivery</h3>
+<ul>
+<li><strong>Write self-explanatory exams.</strong> No course staff are present <a class="c" href="#r-Z4">Z4</a>. Avoid questions with several dependent parts <a class="c" href="#r-Z6">Z6</a>. Fix questions that are "finicky" about answer format; that was a top complaint in the first term <a class="c" href="#r-Z1">Z1</a>.</li>
+<li><strong>Multiple attempts with declining credit are common.</strong> One example is 100/70/50/0 <a class="c" href="#r-Z14">Z14</a>. LSU used 100/90/80/70/60/50 <a class="c" href="#r-O5">O5</a>.
+  <ul>
+  <li>Avoid numeric answers students can find by trial and error <a class="c" href="#r-O5">O5</a>.</li>
+  <li>Michigan State allowed 4–5 attempts (100% credit on the first, 80% after) and gave 30 extra minutes for entering answers. Auto-grading matched hand grading for 12 of 16 students on a sample problem, so keep scratch work linked to the exam for review <a class="c" href="#r-O6">O6</a>.</li>
+  <li>Partial credit was the top complaint from students outside computing majors (13.8% vs 4.4% of computing majors) <a class="c" href="#r-Z4">Z4</a>.</li>
+  <li>Most students choose to grade a question and retry immediately <a class="c" href="#r-Z28">Z28</a>.</li>
+  </ul></li>
+<li><strong>Familiarize students with the interface.</strong>
+  <ul>
+  <li>Offer practice exams in the same interface and built from the same generators, opening about a week ahead <a class="c" href="#r-Z1">Z1</a><a class="c" href="#r-Z10">Z10</a>.</li>
+  <li>Practice matters for learning as well as familiarity. In one intro course, required homework accounted for 57–65% of pre-exam learning and elective practice (practice exams, late homework) for 35–43% <a class="c" href="#r-Z41">Z41</a>.</li>
+  <li>The penalty for online testing in Massachusetts K-12 testing shrank by a half to two-thirds in the second year as students became familiar with it <a class="c" href="#r-O13">O13</a>.</li>
+  <li>Groningen recommends telling students that scores do not differ between paper and computer <a class="c" href="#r-O8">O8</a>.</li>
+  </ul></li>
+<li><strong>Mode effects are small for STEM problem-solving.</strong>
+  <ul>
+  <li>No meaningful mode difference in general chemistry <a class="c" href="#r-O11">O11</a>, and paper and center quizzes scored within 4% of each other at UCF <a class="c" href="#r-O3">O3</a>.</li>
+  <li>Watch reading-heavy, timed items. Reading on screen carries a comprehension penalty of about g = −0.21, larger under time limits <a class="c" href="#r-O10">O10</a>.</li>
+  <li>Watch figure-heavy items. Students who could write on the test scored 3.5 points higher, and more than 90% of scratch sheets came back nearly blank <a class="c" href="#r-O12">O12</a>.</li>
+  </ul></li>
+<li><strong>Handwritten work.</strong> Use document cameras with PrairieLearn image capture <a class="c" href="#r-I5">I5</a>.
+  <ul>
+  <li>AI grading of handwritten math reached 89–93% rubric-item accuracy on proctored exams. Keep it human-reviewed for summative exams <a class="c" href="#r-Z42">Z42</a>.</li>
+  <li>An alternative is UCF's "score clarification": scanned scratch work is reviewed with a TA inside the center <a class="c" href="#r-O3">O3</a><a class="c" href="#r-Z6">Z6</a>.</li>
+  </ul></li>
+<li><strong>AI graders for short text</strong> <a class="c" href="#r-Z27">Z27</a>:
+  <ul>
+  <li>Train on homework data first.</li>
+  <li>Allow 2 attempts, with a 10–30% penalty on the second.</li>
+  <li>Do not rely on student appeals to catch errors; appeals reward "noisier" students.</li>
+  <li>Audit results by hand after the exam.</li>
+  </ul></li>
+<li><strong>Secure review after the exam.</strong> UCF lets students view graded work only on secured machines in the center. TAs are the first stop for grading questions, and there is a fixed 14-day review window <a class="c" href="#r-O1">O1</a><a class="c" href="#r-O3">O3</a>.</li>
+</ul>
+
+<h2 id="policy"><span class="sn">12</span>Course policies the center makes possible</h2>
+<p>Once running an exam costs instructors little effort, more frequent testing and second-chance exams become practical. Most of the learning gains reported in this literature come from these two policies.</p>
+
+<h3>Frequent, shorter exams</h3>
+<ul>
+<li><strong>Same exam time, more sittings:</strong> splitting 5 hours of exams into more, smaller exams raised CS1 code-writing scores by 9–13.5 points. Students still said there were "too many exams" <a class="c" href="#r-Z34">Z34</a>.</li>
+<li><strong>Short exams with second chances:</strong> replacing two midterms with seven short exams plus second chances raised the final from 76.7% to 83.6% and cut D/F grades from 31% to 13% <a class="c" href="#r-O26">O26</a>. Mechanics of materials at Illinois reported a similar pattern <a class="c" href="#r-Z6">Z6</a>.</li>
+<li><strong>Testing effect:</strong> in a 222-study meta-analysis, testing improved classroom learning (g ≈ 0.50) <a class="c" href="#r-O24">O24</a>.
+  <ul>
+  <li>Effects were larger with corrective feedback and when quiz format matched the exam.</li>
+  <li>Each additional test added a little more.</li>
+  <li>High-stakes and low-stakes quizzes worked equally well.</li>
+  </ul></li>
+<li><strong>Anxiety:</strong> practice tests reduced later test anxiety (g = −0.52) <a class="c" href="#r-O25">O25</a>. Retrieval practice helped in 46 of 49 classroom experiments <a class="c" href="#r-O27">O27</a>.</li>
+<li><strong>Equity:</strong> in lower-division science and engineering exams at Minnesota, test anxiety lowered scores for women only. The authors propose more lower-stakes assessments, retakes and longer time limits <a class="c" href="#r-O28">O28</a>.</li>
+<li><strong>Checking project work:</strong> one Illinois course replaced four take-home projects with center tests in which each student re-coded a random fifth of their own project. The final exam mean rose from 72.5% to 76.8% <a class="c" href="#r-O4">O4</a>.</li>
+<li><strong>Frequency vs. second chances:</strong> frequent testing with second chances did not beat frequent testing alone on a common final exam, though students rated the least frequent schedule more stressful. (Abstract only; see <a href="#limits">Evidence notes</a>.) <a class="c" href="#r-Z35">Z35</a></li>
+<li><strong>Testing fatigue:</strong> students taking several CBTF courses report fatigue <a class="c" href="#r-Z6">Z6</a>. Keep to no more than one exam per course per week <a class="c" href="#r-Z30">Z30</a>.</li>
+</ul>
+
+<h3>Second-chance exams</h3>
+<div class="panel t-pink">
+<p class="ph">Recommended default policy</p>
+<p>Use a weighted average with max: 90% of the better score plus 10% of the worse. Offer the retake about a week later, on a different version, with an eligibility step such as extra practice or office hours <a class="c" href="#r-Z30">Z30</a><a class="c" href="#r-I5">I5</a><a class="c" href="#r-Z29">Z29</a>.</p>
+</div>
+<ul>
+<li><strong>Do not use full grade replacement.</strong> Faculty "unanimously agree" it is not viable, because students skip the first exam or study less for it <a class="c" href="#r-Z29">Z29</a><a class="c" href="#r-Z31">Z31</a><a class="c" href="#r-Z33">Z33</a>.</li>
+<li><strong>90-10 beat a 90% capped replacement.</strong> Compared with the cap, 90-10 <a class="c" href="#r-Z30">Z30</a>:
+  <ul>
+  <li>doubled retakes among B students</li>
+  <li>modestly improved later exam scores (d = 0.15–0.28)</li>
+  <li>did not increase unprepared "roll of the dice" retakes</li>
+  <li>was preferred by students</li>
+  </ul></li>
+<li><strong>Keep some "friction."</strong> The first score should always count a little. The exact form matters less <a class="c" href="#r-Z33">Z33</a>. Combining grade insurance with a high possible gain drifts toward the problems of full replacement.</li>
+<li><strong>Anxiety:</strong> second chances cut self-reported test anxiety by about 30%, including for students who never retook an exam <a class="c" href="#r-Z32">Z32</a>.</li>
+<li><strong>Studying:</strong> retakers restudy toward a mastery target, largely regardless of how they scored the first time. Topic weight and question length shape what they restudy <a class="c" href="#r-Z37">Z37</a>.</li>
+<li><strong>Keep the policy simple and release scores fast.</strong> A confusing grade formula and slow manual grading made students retake "just in case" <a class="c" href="#r-Z38">Z38</a>.</li>
+</ul>
+
+<h2 id="onboard"><span class="sn">13</span>Faculty onboarding and communications</h2>
+
+<h3>Is the center right for this course?</h3>
+<p>Illinois uses this checklist <a class="c" href="#r-I5">I5</a>. The course should meet all five conditions:</p>
+<ul>
+<li>The course meets in person.</li>
+<li>It uses PrairieLearn, or a learning management system integrated with PrairieTest.</li>
+<li>The instructor is comfortable handing off logistics.</li>
+<li>The course accepts 50-minute exams, limited materials and asynchronous delivery.</li>
+<li>The instructor locks the exam schedule at the start of the term.</li>
+</ul>
+
+<h3>Onboarding models</h3>
+<h4>UCF workshop</h4>
+<p>UCF's model ran six weeks, about 40 hours in total <a class="c" href="#r-O2">O2</a>:</p>
+<ul>
+<li><strong>Announcement:</strong> made 3 months ahead.</li>
+<li><strong>Intake form:</strong> enrollment, number of TAs, number of assessments, and available publisher test banks.</li>
+<li><strong>Incentives:</strong> a course release, plus a $5,000 TA credit for the 2016 cohort.</li>
+<li><strong>Sitting the exam:</strong> every faculty member had to take a quiz in the center as a student.</li>
+<li><strong>Exit deliverable:</strong> a working digital quiz with at least one variant.</li>
+</ul>
+
+<h4>Illinois at scale</h4>
+<p>Its community-of-practice model stopped scaling. Illinois replaced it with <a class="c" href="#r-Z8">Z8</a>:</p>
+<ul>
+<li>periodic meetings between faculty and the assistant director</li>
+<li>best-practice white papers</li>
+<li>a learning design specialist for faculty outside STEM and coding</li>
+</ul>
+
+<h4>UC Riverside</h4>
+<p>Onboarding took a lot of the facilitator's time, because "each instructor has a unique testing philosophy." The facilitator emails every instructor before each term and checks in during it <a class="c" href="#r-Z7">Z7</a>.</p>
+
+<h3>Required steps for each course</h3>
+<ol class="steps">
+<li>Request service one term ahead <a class="c" href="#r-I2">I2</a>.</li>
+<li>Enroll students in the scheduler early. Late enrollment leaves fewer open slots <a class="c" href="#r-I5">I5</a>.</li>
+<li>Link each exam to its reservation window in advance. UC San Diego's deadline is close of business the day before the window opens <a class="c" href="#r-I2">I2</a>.</li>
+<li>Pilot every test in the facility <a class="c" href="#r-I2">I2</a>.</li>
+<li>Publish the center's syllabus statement at least a week before the first window <a class="c" href="#r-I2">I2</a>. Illinois's required statement <a class="c" href="#r-I5">I5</a> says that:
+  <ul>
+  <li>the center's policies are the course's policies</li>
+  <li>violations in the center are violations in the course</li>
+  <li>accommodation letters should be filed early</li>
+  <li>problems must be reported to a proctor before logging off</li>
+  <li>students must complete the orientation</li>
+  </ul></li>
+<li>Send the two booking reminders described in <a href="#sched">Scheduling</a> <a class="c" href="#r-Z7">Z7</a>.</li>
+</ol>
+
+<h3>Student-facing materials</h3>
+<ul>
+<li><strong>Orientation:</strong> Illinois requires a 10–15 minute orientation module before a student's first exam <a class="c" href="#r-I5">I5</a>. Add hands-on practice on the platform for students less familiar with it <a class="c" href="#r-O9">O9</a>.</li>
+<li><strong>How-to guides:</strong> write separate guides for facilitators, instructors, proctors and students, and keep them on a website rather than in long PDFs <a class="c" href="#r-Z7">Z7</a>.</li>
+</ul>
+
+<h2 id="students"><span class="sn">14</span>Student experience</h2>
+<ul>
+<li><strong>Flexibility is the main thing students value.</strong>
+  <ul>
+  <li>84% of students at UC Riverside liked the flexibility, and more than 90% found reservations easy to make <a class="c" href="#r-Z7">Z7</a>.</li>
+  <li>93% at UCF valued flexible scheduling <a class="c" href="#r-O1">O1</a>.</li>
+  <li>At Illinois, 45% were more satisfied with the center than with paper exams and 17% less satisfied. Among non-computing majors the split was 36% vs 27% <a class="c" href="#r-Z4">Z4</a>.</li>
+  </ul></li>
+<li><strong>Anxiety:</strong> taking exams in the center produced no more anxiety and no different performance than in-class laptop exams <a class="c" href="#r-Z9">Z9</a><a class="c" href="#r-Z36">Z36</a>.
+  <ul><li>Students tended to prefer whichever format they had most recently scored well in <a class="c" href="#r-Z25">Z25</a>.</li></ul></li>
+<li><strong>Immediate feedback</strong> is liked by most students, but it raises anxiety for some when they see a wrong answer mid-exam <a class="c" href="#r-Z4">Z4</a>.</li>
+<li><strong>What students asked for at UC Riverside</strong> <a class="c" href="#r-Z7">Z7</a>:
+  <ul>
+  <li>more spacing between seats</li>
+  <li>more frequent cleaning</li>
+  <li>half-hour start times</li>
+  <li>extra time</li>
+  </ul></li>
+<li><strong>Failures to design against,</strong> from a very large Nigerian university <a class="c" href="#r-O9">O9</a>:
+  <ul>
+  <li>server failures with waits of several hours</li>
+  <li>no on-site IT help</li>
+  <li>too few computers for the scheduled cohort</li>
+  <li>nowhere to sit while waiting</li>
+  </ul></li>
+<li><strong>Link to support:</strong> during finals, Illinois points students to counseling and health resources <a class="c" href="#r-I5">I5</a>.</li>
+</ul>
+
+<h2 id="budget"><span class="sn">15</span>Budget and funding</h2>
+<h3>Annual operating cost at Illinois (2018)</h3>
+<p>These figures cover about 100,000 exams a year <a class="c" href="#r-Z5">Z5</a>.</p>
+<div class="tbl"><table>
+<thead><tr><th>Item</th><th>Cost</th></tr></thead>
+<tbody>
+<tr><td>Staff: full-time coordinator, 2 lead proctors, undergraduate proctors, part-time IT</td><td class="num">~$160,000/yr</td></tr>
+<tr><td>Computer refresh every 4–5 years (amortized)</td><td class="num">~$15,000/yr</td></tr>
+<tr><td>Cloud hosting for the exam platform and scheduler</td><td class="num">~$10,000/yr</td></tr>
+<tr><td>Replacement parts</td><td class="num">~$3,000/yr</td></tr>
+<tr><td>Scratch paper (~170 reams per semester)</td><td class="num">~$1,000/yr</td></tr>
+<tr><td><strong>Total</strong>, under $2 per exam</td><td class="num"><strong>~$190,000/yr</strong></td></tr>
+<tr><td>One-time: furnishing a 90-seat lab from scratch</td><td class="num">~$75,000</td></tr>
+</tbody></table></div>
+<p>The authors describe this as "the same order of magnitude as just printing" exams and "an order of magnitude cheaper than commercial exam proctoring services." These figures exclude space and utilities <a class="c" href="#r-Z5">Z5</a><a class="c" href="#r-Z6">Z6</a>. The cost was still about $2 per exam in 2024 <a class="c" href="#r-Z8">Z8</a>.</p>
+
+<h3>Room size and proctoring cost</h3>
+<p>Each room needs at least two proctors whatever its size, so larger rooms are much cheaper per testing hour <a class="c" href="#r-Z8">Z8</a>.</p>
+<div class="tbl"><table>
+<thead><tr><th>Lab</th><th>Testing hours/week</th><th>Proctoring/week</th><th>Cost per testing hour</th></tr></thead>
+<tbody>
+<tr><td>33 seats</td><td class="num">1,617</td><td class="num">$1,960</td><td class="num">$1.21</td></tr>
+<tr><td>45 seats</td><td class="num">1,960</td><td class="num">$1,960</td><td class="num">$1.00</td></tr>
+<tr><td>83 seats</td><td class="num">4,648</td><td class="num">$2,240</td><td class="num">$0.48</td></tr>
+<tr><td>100 seats</td><td class="num">5,600</td><td class="num">$2,240</td><td class="num">$0.40</td></tr>
+</tbody></table></div>
+
+<h3>Making the case</h3>
+<ul>
+<li><strong>Faculty value it:</strong> about half of Illinois instructors would accept a 20% smaller course staff to keep the center. 90% of courses came back in the next semester they were offered <a class="c" href="#r-Z5">Z5</a><a class="c" href="#r-Z6">Z6</a>.</li>
+<li><strong>Freed TA time:</strong> UCF estimated that 24 TA contracts (about $600,000 a year) could move from grading to tutoring <a class="c" href="#r-O2">O2</a>.
+  <ul><li>An earlier UCF model put breakeven at a combined cohort of about 1,150 students per term. That is the point where grading hours saved equal proctoring hours needed <a class="c" href="#r-O1">O1</a>.</li></ul></li>
+<li><strong>Funding sources Illinois has used</strong> <a class="c" href="#r-Z1">Z1</a><a class="c" href="#r-Z8">Z8</a>:
+  <ul>
+  <li>college innovation funds</li>
+  <li>a department that paid for a lab in exchange for testing capacity</li>
+  <li>joint support from two colleges</li>
+  </ul></li>
+<li><strong>Avoid fee-dependence</strong> (see the Utah example in <a href="#launch">Launch roadmap</a>). Personnel was 76–91% of Utah's expenses, and it took about 3 months to train specialized staff <a class="c" href="#r-I4">I4</a>.</li>
+</ul>
+
+<h2 id="metrics"><span class="sn">16</span>Metrics and continuous improvement</h2>
+<p><span class="syn">Synthesis</span> Review this list every term. The individual items come from the sources cited.</p>
+<ul>
+<li><strong>Utilization:</strong> seat use by hour and day against the forecast <a class="c" href="#r-Z2">Z2</a>. Peak days should stay at or below 85% <a class="c" href="#r-Z4">Z4</a>.</li>
+<li><strong>Reservations:</strong> reschedule rate, no-show rate, and missed reservations per student (to spot abuse) <a class="c" href="#r-Z5">Z5</a>.</li>
+<li><strong>Incidents:</strong> incidents, machine failures and integrity cases per 1,000 reservations <a class="c" href="#r-Z8">Z8</a>. Bathroom exits per session, to check whether the policy works <a class="c" href="#r-Z8">Z8</a>.</li>
+<li><strong>Accommodations:</strong> time used versus time granted, for the disability office <a class="c" href="#r-O21">O21</a><a class="c" href="#r-O22">O22</a>.</li>
+<li><strong>Per exam:</strong> score trend by booking time <a class="c" href="#r-I5">I5</a>, per-variant difficulty <a class="c" href="#r-Z17">Z17</a><a class="c" href="#r-O33">O33</a>, and item discrimination <a class="c" href="#r-O29">O29</a>.</li>
+<li><strong>Subgroup outcomes</strong> when a course moves from paper to the center <a class="c" href="#r-O13">O13</a>.</li>
+<li><strong>Surveys:</strong> student and faculty surveys each term <a class="c" href="#r-Z4">Z4</a>, and course return rate <a class="c" href="#r-Z6">Z6</a>.</li>
+<li><strong>Annual report</strong> with a satisfaction survey <a class="c" href="#r-I1">I1</a>.</li>
+</ul>
+
+<h2 id="timeline"><span class="sn">17</span>Launch timeline</h2>
+<p><span class="syn">Synthesis</span> This sequence assembles the recommendations above into a schedule for a first pilot quarter.</p>
+<div class="tbl"><table>
+<thead><tr><th>When</th><th>Do</th></tr></thead>
+<tbody>
+<tr><td class="num">12–9 months out</td><td>Name an accountable manager and faculty leads. Secure central funding and a room. Engage AccessibleNU, IT security and the academic integrity office. Recruit 2–4 pilot courses that already use auto-graded homework, or can start using it.</td></tr>
+<tr><td class="num">9–6 months out</td><td>Choose the platform: PrairieTest plus PrairieLearn or a learning management system. Design the room layout with accessibility specialists. Build the network VLAN and allow-list. Pilot faculty run their questions as homework.</td></tr>
+<tr><td class="num">6–3 months out</td><td>Install machines, privacy filters, cameras, racks and calculators. Write the documents: service agreement, syllabus statement, student rules, accommodation workflow, incident and outage protocols. Hire a coordinator.</td></tr>
+<tr><td class="num">3–1 months out</td><td>Hire and train proctors with mock sessions. Collect exam plans and check load is at or below 70%. Faculty sit an exam as students. Run a dry run with volunteers.</td></tr>
+<tr><td class="num">Weeks 1–2</td><td>Student orientation module. Booking opens, with reminders. Low-stakes "Exam 0" sittings to test the systems.</td></tr>
+<tr><td class="num">During term</td><td>Weekly proctor briefings and instructor check-ins. Item and score-trend analysis after each window. Log incidents.</td></tr>
+<tr><td class="num">End of term</td><td>Student and faculty surveys. Utilization and incident review. Revise policies. Set booking priority for next term.</td></tr>
+</tbody></table></div>
+
+<h2 id="limits"><span class="sn">18</span>Evidence notes and limitations</h2>
+<ul>
+<li><strong>Read from the abstract only</strong> (no open full text found):
+  <ul>
+  <li>Gulati et al., EDULEARN 2024 <a class="c" href="#r-Z10">Z10</a></li>
+  <li>Herman et al., ICER 2025 <a class="c" href="#r-Z35">Z35</a></li>
+  <li>Emeka et al., SIGCSE 2025 <a class="c" href="#r-Z36">Z36</a></li>
+  </ul>
+  Claims from these are labeled in the text. Northwestern's library access to the ACM Digital Library and IATED should give you the full texts.</li>
+<li><strong>Not retrieved at all:</strong>
+  <ul>
+  <li>Fox, "Bootstrapping a Computer-Based Testing Facility Using Shared Lab Space" (SIGCSE Virtual 2026). It is the most relevant startup report for a new center, but it is hosted on Google Drive and could not be fetched. The Berkeley figures in this manual come from Fox's project page <a class="c" href="#r-I7">I7</a>. Worth reading directly.</li>
+  <li>Burr et al. (2016), "Key Points to Facilitate the Adoption of Computer-Based Assessments." The fetch was blocked by a CAPTCHA.</li>
+  </ul></li>
+<li><strong>Read in part:</strong>
+  <ul>
+  <li>Yang et al. 2021 <a class="c" href="#r-O24">O24</a>: pp. 1–18, which cover the main results; the Discussion was not read.</li>
+  <li>Kurdi et al. 2020 <a class="c" href="#r-O31">O31</a>: about pp. 121–158.</li>
+  </ul></li>
+<li><strong>Outside the 2016–2026 window:</strong> Boevé et al. <a class="c" href="#r-O8">O8</a> was published in December 2015. It is included because it is one of the few controlled studies from inside a university exam facility.</li>
+<li><strong>Different study populations:</strong> several item-bank studies use medical or veterinary exams <a class="c" href="#r-O29">O29</a><a class="c" href="#r-O30">O30</a><a class="c" href="#r-O32">O32</a><a class="c" href="#r-O33">O33</a>. The mode-effect evidence includes K-12 data <a class="c" href="#r-O13">O13</a>. Treat these as indicative for undergraduate STEM.</li>
+<li><strong>Before generative AI:</strong> most proctoring comparisons predate widespread use of generative AI <a class="c" href="#r-Z24">Z24</a><a class="c" href="#r-Z25">Z25</a><a class="c" href="#r-O16">O16</a>.</li>
+<li><strong>Figures change over time:</strong> Illinois seat counts, hours and window lengths vary by year and source. This manual gives the most recent figure and the year.
+  <ul><li>One abstract disagreement: the PEER web abstract for <a class="c" href="#r-Z9">Z9</a> reports lower anxiety in the testing center. The paper itself reports no difference, and this manual follows the paper.</li></ul></li>
+<li><strong>Northwestern specifics</strong> are not drawn from any source and need checking with the offices involved. These include AccessibleNU workflows, academic integrity routing, and the rules on out-of-class exam time.</li>
+</ul>
+
+<h2 id="refs"><span class="sn">19</span>References</h2>
+<div class="refs">
+<h3>Z · Craig Zilles and co-authors</h3>
+<h4>Operating a center</h4>
+<ol>
+<li id="r-Z1"><span class="rid">Z1</span>Zilles, C., Deloatch, R., Bailey, J., Khattar, B., Fagen, W., Heeren, C., Mussulman, D., &amp; West, M. (2015). Computerized testing: A vision and initial experiences. <em>ASEE Annual Conference</em>. <a href="https://zilles.web.engr.illinois.edu/papers/TestingCenterASEE15.pdf">PDF</a> · <a href="https://peer.asee.org/23726">ASEE PEER</a></li>
+<li id="r-Z2"><span class="rid">Z2</span>West, M., &amp; Zilles, C. (2016). Modeling student scheduling preferences in a computer-based testing facility. <em>ACM Learning @ Scale</em> (work in progress). <a href="https://zilles.web.engr.illinois.edu/papers/cbtf_scheduling_LatS_2016.pdf">PDF</a></li>
+<li id="r-Z3"><span class="rid">Z3</span>Zilles, C., West, M., &amp; Mussulman, D. (2016). Student behavior in selecting an exam time in a computer-based testing facility. <em>ASEE Annual Conference</em>. <a href="https://zilles.web.engr.illinois.edu/papers/cbtf_scheduling_asee_2016.pdf">PDF</a></li>
+<li id="r-Z4"><span class="rid">Z4</span>Zilles, C., West, M., Mussulman, D., &amp; Sacris, C. (2018). Student and instructor experiences with a computer-based testing facility. <em>EDULEARN18</em>. <a href="https://zilles.web.engr.illinois.edu/papers/paper_cbtf_edulearn_2018.pdf">PDF</a></li>
+<li id="r-Z5"><span class="rid">Z5</span>Zilles, C., West, M., Mussulman, D., &amp; Bretl, T. (2018). Making testing less trying: Lessons learned from operating a computer-based testing facility. <em>IEEE Frontiers in Education (FIE)</em>. <a href="https://zilles.web.engr.illinois.edu/papers/zilles_cbtf_fie_2018.pdf">PDF</a></li>
+<li id="r-Z6"><span class="rid">Z6</span>Zilles, C., West, M., Herman, G., &amp; Bretl, T. (2019). Every university should have a computer-based testing facility. <em>CSEDU 2019</em>, 414–420. <a href="https://zilles.web.engr.illinois.edu/papers/zilles_csedu_cbtf_2019.pdf">PDF</a> · <a href="https://doi.org/10.5220/0007753304140420">DOI</a></li>
+<li id="r-Z7"><span class="rid">Z7</span>Downey, K., Miller, K., Silva, M., &amp; Zilles, C. (2024). One solution to addressing assessment logistical problems: An experience setting up and operating an in-person testing center. <em>SIGCSE 2024</em>. (UC Riverside) <a href="https://zilles.web.engr.illinois.edu/papers/SIGCSE2024_DowneyMillerSilvaZilles.pdf">PDF</a> · <a href="https://doi.org/10.1145/3626252.3630902">DOI</a></li>
+<li id="r-Z8"><span class="rid">Z8</span>Sosnowski, J., Baker, J. M., Arnold, O., Silva, M., Mussulman, D., Zilles, C., &amp; West, M. (2024). Reflections on 10 years of operating a computer-based testing facility: Lessons learned, best practices. <em>ASEE Annual Conference</em>. <a href="https://peer.asee.org/47930">ASEE PEER</a> · <a href="https://nemo.asee.org/public/conferences/344/papers/44303/download">PDF</a></li>
+<li id="r-Z9"><span class="rid">Z9</span>Emeka, C. A., West, M., Sosnowski, J., Herman, G. L., Zilles, C., &amp; Silva, M. (2025). Do centralized testing centers influence test anxiety for engineering students? <em>ASEE Annual Conference</em>. <a href="https://peer.asee.org/56303">ASEE PEER</a> · <a href="https://nemo.asee.org/public/conferences/365/papers/45708/download">PDF</a></li>
+<li id="r-Z10"><span class="rid">Z10</span>Gulati, R., Zilles, C., West, M., &amp; Silva, M. (2024). Unpacking the influence of computer-based testing modalities on student study behaviour and performance. <em>EDULEARN24</em>, 9900–9908. <a href="https://library.iated.org/view/GULATI2024UNP">IATED</a> · <a href="https://doi.org/10.21125/edulearn.2024.2379">DOI</a> <span class="flag">Abstract only</span></li>
+<li id="r-Z11"><span class="rid">Z11</span>Fox, A., &amp; Zilles, C. (2026). Scalable exam administration: The proctoring crisis requires a SEA change. Submitted to <em>Communications of the ACM</em>. <a href="https://armandofox.com/assets/pdf/SEAChangeInAssessment-CACM.pdf">PDF</a></li>
+<li id="r-Z12"><span class="rid">Z12</span>Fox, A., &amp; Zilles, C. (2026, March 19). Blue books are not the answer to AI. <em>Inside Higher Ed</em>. <a href="https://www.insidehighered.com/opinion/views/2026/03/19/blue-books-are-not-answer-ai-opinion">Article</a></li>
+</ol>
+<h4>Integrity, randomization and fairness</h4>
+<ol>
+<li id="r-Z13"><span class="rid">Z13</span>Chen, B., West, M., &amp; Zilles, C. (2017). Do performance trends suggest wide-spread collaborative cheating on asynchronous exams? <em>L@S 2017</em>. <a href="https://zilles.web.engr.illinois.edu/papers/async_exam_LatS_2017.pdf">PDF</a> · <a href="https://doi.org/10.1145/3051457.3051465">DOI</a></li>
+<li id="r-Z14"><span class="rid">Z14</span>Chen, B., West, M., &amp; Zilles, C. (2018). How much randomization is needed to deter collaborative cheating on asynchronous exams? <em>L@S 2018</em>. <a href="https://zilles.web.engr.illinois.edu/papers/chen_paper_async_randomization_las_2018.pdf">PDF</a> · <a href="https://doi.org/10.1145/3231644.3231664">DOI</a></li>
+<li id="r-Z15"><span class="rid">Z15</span>Sud, P., West, M., &amp; Zilles, C. (2019). Reducing difficulty variance in randomized assessments. <em>ASEE Annual Conference</em>. <a href="https://zilles.web.engr.illinois.edu/papers/sud_filter_exams_asee_2019.pdf">PDF</a> · <a href="https://doi.org/10.18260/1-2--33228">DOI</a></li>
+<li id="r-Z16"><span class="rid">Z16</span>Chen, B., West, M., &amp; Zilles, C. (2019). Predicting the difficulty of automatic item generators on exams from their difficulty on homeworks. <em>L@S 2019</em>. <a href="https://zilles.web.engr.illinois.edu/papers/chen_predicting_difficulty_las_2019.pdf">PDF</a></li>
+<li id="r-Z17"><span class="rid">Z17</span>Chen, B., Zilles, C., West, M., &amp; Bretl, T. (2019). Effect of discrete and continuous parameter variation on difficulty in automatic item generation. <em>AIED 2019</em>, 71–83. <a href="https://zilles.web.engr.illinois.edu/papers/chen_parameter_variation_aied_2019.pdf">PDF</a></li>
+<li id="r-Z18"><span class="rid">Z18</span>Silva, M., West, M., &amp; Zilles, C. (2020). Measuring the score advantage on asynchronous exams in an undergraduate CS course. <em>SIGCSE 2020</em>. <a href="https://zilles.web.engr.illinois.edu/papers/silva_async_vs_sync_sigcse_2020.pdf">PDF</a> · <a href="https://doi.org/10.1145/3328778.3366859">DOI</a></li>
+<li id="r-Z19"><span class="rid">Z19</span>Chen, B., Azad, S., Fowler, M., West, M., &amp; Zilles, C. (2020). Learning to cheat: Quantifying changes in score advantage of unproctored assessments over time. <em>L@S 2020</em>. <a href="https://zilles.web.engr.illinois.edu/papers/learning_to_cheat_las_2020.pdf">PDF</a></li>
+<li id="r-Z20"><span class="rid">Z20</span>Emeka, C., &amp; Zilles, C. (2020). Student perceptions of fairness and security in a versioned programming exam. <em>ICER 2020</em>. <a href="https://zilles.web.engr.illinois.edu/papers/fairness_emeka_icer_2020.pdf">PDF</a> · <a href="https://doi.org/10.1145/3372782.3406275">DOI</a></li>
+<li id="r-Z21"><span class="rid">Z21</span>Fowler, M., Smith, D. H., Emeka, C., West, M., &amp; Zilles, C. (2022). Are we fair? Quantifying score impacts of computer science exams with randomized question pools. <em>SIGCSE 2022</em>. <a href="https://zilles.web.engr.illinois.edu/papers/exam_variant_sigcse_2022.pdf">PDF</a></li>
+<li id="r-Z22"><span class="rid">Z22</span>Fowler, M., &amp; Zilles, C. (2021). Superficial code-guise: Investigating the impact of surface feature changes on students' programming question scores. <em>SIGCSE 2021</em>. <a href="https://zilles.web.engr.illinois.edu/papers/fowler_surface_features_SIGCSE_2020.pdf">PDF</a> · <a href="https://doi.org/10.1145/3408877.3432413">DOI</a></li>
+<li id="r-Z23"><span class="rid">Z23</span>Fowler, M., Smith, D. H., &amp; Zilles, C. (2024). Quickly producing "isomorphic" exercises: Quantifying the impact of programming question permutations. <em>ITiCSE 2024</em>. <a href="https://zilles.web.engr.illinois.edu/papers/fowler_surfacefeature_ITiCSE_2024.pdf">PDF</a> · <a href="https://doi.org/10.1145/3649217.3653617">DOI</a></li>
+<li id="r-Z24"><span class="rid">Z24</span>Gulati, R., West, M., Zilles, C., &amp; Silva, M. (2024). Comparing the security of three proctoring regimens for bring-your-own-device exams. <em>SIGCSE 2024</em>. <a href="https://zilles.web.engr.illinois.edu/papers/SIGCSE_BYOD_Proctoring.pdf">PDF</a> · <a href="https://doi.org/10.1145/3626252.3630809">DOI</a></li>
+<li id="r-Z25"><span class="rid">Z25</span>Emeka, C., West, M., Zilles, C., &amp; Silva, M. (2024). A comparison of proctoring regimens for computer-based computer science exams. <em>ITiCSE 2024</em>. <a href="https://zilles.web.engr.illinois.edu/papers/emeka_proctoring_regimens_ITiCSE_2024.pdf">PDF</a> · <a href="https://doi.org/10.1145/3649217.3653536">DOI</a></li>
+<li id="r-Z26"><span class="rid">Z26</span>Chen, B., Lewis, C. M., West, M., &amp; Zilles, C. (2024). Plagiarism in the age of generative AI: Cheating method change and learning loss in an intro to CS course. <em>L@S 2024</em>. <a href="https://zilles.web.engr.illinois.edu/papers/chen_chatgpt_cheating_l_s_2024.pdf">PDF</a> · <a href="https://doi.org/10.1145/3657604.3662046">DOI</a></li>
+<li id="r-Z27"><span class="rid">Z27</span>Azad, S., Chen, B., Fowler, M., West, M., &amp; Zilles, C. (2020). Strategies for deploying unreliable AI graders in high-transparency high-stakes exams. <em>AIED 2020</em>. <a href="https://zilles.web.engr.illinois.edu/papers/azad_ai_autograders_aied_2020.pdf">PDF</a></li>
+<li id="r-Z28"><span class="rid">Z28</span>Verma, A., Bretl, T., West, M., &amp; Zilles, C. (2020). A quantitative analysis of when students choose to grade questions on computerized exams with multiple attempts. <em>L@S 2020</em>. <a href="https://zilles.web.engr.illinois.edu/papers/verma_answering_behavior_las_2020.pdf">PDF</a> · <a href="https://doi.org/10.1145/3386527.3406740">DOI</a></li>
+</ol>
+<h4>Course policy: frequent and second-chance testing</h4>
+<ol>
+<li id="r-Z29"><span class="rid">Z29</span>Herman, G., Varghese, K., &amp; Zilles, C. (2019). Second-chance testing course policies and student behavior. <em>IEEE FIE 2019</em>. <a href="https://zilles.web.engr.illinois.edu/papers/herman_second_chance_fie_2019.pdf">PDF</a></li>
+<li id="r-Z30"><span class="rid">Z30</span>Herman, G. L., Cai, Z., Bretl, T., Zilles, C., &amp; West, M. (2020). Comparison of grade replacement and weighted averages for second-chance exams. <em>ICER 2020</em>. <a href="https://zilles.web.engr.illinois.edu/papers/herman_second_chance_icer_2020.pdf">PDF</a> · <a href="https://doi.org/10.1145/3372782.3406260">DOI</a></li>
+<li id="r-Z31"><span class="rid">Z31</span>Emeka, C., Bretl, T., Herman, G., West, M., &amp; Zilles, C. (2021). Students' perceptions and behavior related to second-chance testing. <em>IEEE FIE 2021</em>. <a href="https://zilles.web.engr.illinois.edu/papers/emeka_second_chance_fie_2021.pdf">PDF</a></li>
+<li id="r-Z32"><span class="rid">Z32</span>Emeka, C. A., Zilles, C., West, M., Herman, G. L., &amp; Bretl, T. (2023). Second-chance testing as a means of reducing students' test anxiety and improving outcomes. <em>ASEE Annual Conference</em>. <a href="https://zilles.web.engr.illinois.edu/papers/emeka_second_chance_test_anxiety_asee_2023.pdf">PDF</a></li>
+<li id="r-Z33"><span class="rid">Z33</span>Emeka, C. A., Smith, D. H., Zilles, C., West, M., Herman, G. L., &amp; Bretl, T. (2023). Determining the best policies for second-chance tests for STEM students. <em>ASEE Annual Conference</em>. <a href="https://zilles.web.engr.illinois.edu/papers/emeka_second_chance_policy_asee_2023.pdf">PDF</a></li>
+<li id="r-Z34"><span class="rid">Z34</span>Smith, D. H., Emeka, C., Fowler, M., West, M., &amp; Zilles, C. (2023). Investigating the effects of testing frequency on programming performance and students' behavior. <em>SIGCSE 2023</em>. <a href="https://zilles.web.engr.illinois.edu/papers/frequent_testing_sigcse23.pdf">PDF</a> · <a href="https://doi.org/10.1145/3545945.3569821">DOI</a></li>
+<li id="r-Z35"><span class="rid">Z35</span>Herman, G. L., Patel, K., Emeka, C., Zilles, C., &amp; West, M. (2025). Frequent testing vs. second-chance testing: An exploration. <em>ICER 2025</em>. <a href="https://doi.org/10.1145/3702652.3744210">DOI</a> <span class="flag">Abstract only</span></li>
+<li id="r-Z36"><span class="rid">Z36</span>Emeka, C., Zilles, C., Sosnowski, J., West, M., Herman, G., &amp; Silva, M. (2025). Measuring test anxiety of two computerized exam approaches. <em>SIGCSE TS 2025</em>. <a href="https://doi.org/10.1145/3641554.3701964">DOI</a> <span class="flag">Abstract only</span></li>
+<li id="r-Z37"><span class="rid">Z37</span>Flygare, L., Smith, D. H., Herman, G., Fowler, M., &amp; Zilles, C. (2026). How students focus their studying when offered exam re-takes. <em>ITiCSE 2026</em>. <a href="https://zilles.web.engr.illinois.edu/papers/flygare_retake_studying_ITiCSE_2026.pdf">PDF</a> · <a href="https://doi.org/10.1145/3803400.3809349">DOI</a></li>
+<li id="r-Z38"><span class="rid">Z38</span>dos Santos Montagner, I., Ferrão, R. C., Kurauchi, A., Silva, M., &amp; Zilles, C. (2024). Evaluating mastery-oriented grading in an intensive CS1 course. <em>SIGCSE 2024</em>. <a href="https://zilles.web.engr.illinois.edu/papers/mastery_INSPER_SIGCSE_2024.pdf">PDF</a> · <a href="https://doi.org/10.1145/3626252.3630841">DOI</a></li>
+<li id="r-Z39"><span class="rid">Z39</span>Zilles, C., Zhao, C., Chen, Y., Matthews, E. M., &amp; West, M. (2024). A case for Bayesian grading. <em>SIGCSE Virtual 2024</em>. <a href="https://zilles.web.engr.illinois.edu/papers/zilles_bayesian_grading_sigcsev_2024.pdf">PDF</a> · <a href="https://doi.org/10.1145/3649165.3703624">DOI</a></li>
+<li id="r-Z40"><span class="rid">Z40</span>Gulati, R., West, M., Zilles, C., &amp; Silva, M. (2023). Comparing student outcomes in online vs. in-person sections of an on-campus computer science course. <em>ASEE Annual Conference</em>. <a href="https://zilles.web.engr.illinois.edu/papers/gulati_online_vs_in-person_asee_2023.pdf">PDF</a></li>
+<li id="r-Z41"><span class="rid">Z41</span>Fowler, M., Chen, B., West, M., &amp; Zilles, C. (2021). How productive are homework and elective practice? <em>CSEDM Workshop 2021</em>. <a href="https://zilles.web.engr.illinois.edu/papers/fowler_learning_csedm_2021.pdf">PDF</a></li>
+<li id="r-Z42"><span class="rid">Z42</span>Levine, J., Aenlle, M., Zilles, C., West, M., &amp; Silva, M. (2026). Automated grading of handwritten mathematics using vision-capable LLMs. <em>AIED 2026</em>. <a href="https://zilles.web.engr.illinois.edu/papers/Levine_Automated_Grading_of_Handwritten_Mathematics_Using_Vision_Capable_LLMs_AIED_2026.pdf">PDF</a></li>
+</ol>
+
+<h3>O · Other authors, 2015–2026</h3>
+<h4>Testing centers at other institutions</h4>
+<ol>
+<li id="r-O1"><span class="rid">O1</span>DeMara, R. F., Khoshavi, N., Pyle, S. D., Edison, J., Hartshorne, R., Chen, B., &amp; Georgiopoulos, M. (2016). Redesigning computer engineering gateway courses using a novel remediation hierarchy. <em>ASEE Annual Conference</em>. (UCF) <a href="https://peer.asee.org/redesigning-computer-engineering-gateway-courses-using-a-novel-remediation-hierarchy">ASEE PEER</a></li>
+<li id="r-O2"><span class="rid">O2</span>DeMara, R. F., Chen, B., Hartshorne, R., &amp; Thripp, R. (2017). Elevating participation and outcomes with computer-based assessments: An immersive development workshop for engineering faculty. <em>Computers in Education Journal</em>, 8(3). <a href="https://cal.ucf.edu/wp-content/uploads/2020/06/j_demara_CoED_2017.pdf">PDF</a></li>
+<li id="r-O3"><span class="rid">O3</span>Tian, T., &amp; DeMara, R. F. (2018). High-fidelity digitized assessment of heat transfer fundamentals using a tiered delivery strategy. <em>ASEE Annual Conference</em>. <a href="https://peer.asee.org/high-fidelity-digitized-assessment-of-heat-transfer-fundamentals-using-a-tiered-delivery-strategy.pdf">PDF</a> · <a href="https://doi.org/10.18260/1-2--30575">DOI</a></li>
+<li id="r-O4"><span class="rid">O4</span>Nip, T., Gunter, E. L., Herman, G. L., Morphew, J. W., &amp; West, M. (2018). Using a computer-based testing facility to improve student learning in a programming languages and compilers course. <em>SIGCSE 2018</em>. <a href="https://lagrange.mechse.illinois.edu/pubs/NiGuHeMoWe2018/NiGuHeMoWe2018.pdf">PDF</a> · <a href="https://doi.org/10.1145/3159450.3159500">DOI</a></li>
+<li id="r-O5"><span class="rid">O5</span>Smolinsky, L., Marx, B. D., Olafsson, G., &amp; Ma, Y. A. (2020). Computer-based and paper-and-pencil tests: A study in calculus for STEM majors. <em>Journal of Educational Computing Research</em>, 58(7). (LSU) <a href="https://arxiv.org/pdf/2005.05462">arXiv PDF</a></li>
+<li id="r-O6"><span class="rid">O6</span>Ardister, J., Recktenwald, G., &amp; Roccabianca, S. (2024). Paper or silicon: Assessing student understanding in a computer-based testing environment using PrairieLearn. <em>ASEE Annual Conference</em>. (Michigan State) <a href="https://par.nsf.gov/servlets/purl/10575571">PDF</a> · <a href="https://doi.org/10.18260/1-2--47828">DOI</a></li>
+<li id="r-O7"><span class="rid">O7</span>Laine, K., Sipilä, E., Anderson, M., &amp; Sydänheimo, L. (2016). Electronic exam in electronics studies. <em>SEFI Annual Conference</em>. (Tampere) <a href="https://www.sefi.be/wp-content/uploads/2017/09/laine-electronic-exam-in-eletronics-studies-9.pdf">PDF</a></li>
+<li id="r-O8"><span class="rid">O8</span>Boevé, A. J., Meijer, R. R., Albers, C. J., Beetsma, Y., &amp; Bosker, R. J. (2015). Introducing computer-based testing in high-stakes exams in higher education: Results of a field experiment. <em>PLoS ONE</em>, 10(12). (Groningen) <a href="https://doi.org/10.1371/journal.pone.0143616">Article</a></li>
+<li id="r-O9"><span class="rid">O9</span>Zakariya, Y. F., Alotaibi, S. B., Alrashood, J. S., &amp; Alrosaa, T. M. (2026). Computer-based testing in higher education: A phenomenology investigation into undergraduate students' perspectives through the technology acceptance model. <em>Frontiers in Psychology</em>, 17. <a href="https://doi.org/10.3389/fpsyg.2026.1602964">Article</a></li>
+</ol>
+<h4>Mode effects</h4>
+<ol>
+<li id="r-O10"><span class="rid">O10</span>Delgado, P., Vargas, C., Ackerman, R., &amp; Salmerón, L. (2018). Don't throw away your printed books: A meta-analysis on the effects of reading media on reading comprehension. <em>Educational Research Review</em>, 25, 23–38. <a href="https://www.uv.es/lasalgon/papers/Delgado%202018%20dont%20throw%20away%20your%20printed%20books.pdf">Author PDF</a> · <a href="https://doi.org/10.1016/j.edurev.2018.09.003">DOI</a></li>
+<li id="r-O11"><span class="rid">O11</span>Prisacari, A. A., Holme, T. A., &amp; Danielson, J. (2017). Comparing student performance using computer and paper-based tests: Results from two studies in general chemistry. <em>Journal of Chemical Education</em>, 94(12). <a href="https://doi.org/10.1021/acs.jchemed.7b00274">DOI</a></li>
+<li id="r-O12"><span class="rid">O12</span>Settlage, D. M., &amp; Wollscheid, J. R. (2024). Deconstructing the testing mode effect: Analyzing the difference between writing and no writing on the test. <em>Journal of the Scholarship of Teaching and Learning</em>, 24(2). <a href="https://scholarworks.iu.edu/journals/index.php/josotl/article/view/35209">Article</a></li>
+<li id="r-O13"><span class="rid">O13</span>Backes, B., &amp; Cowan, J. (2019). Is the pen mightier than the keyboard? The effect of online testing on measured student achievement. <em>Economics of Education Review</em>, 68. <a href="https://caldercenter.org/sites/default/files/2024-11/WP%20190.pdf">Working paper PDF</a> · <a href="https://doi.org/10.1016/j.econedurev.2018.12.007">DOI</a></li>
+</ol>
+<h4>Integrity and generative AI</h4>
+<ol>
+<li id="r-O14"><span class="rid">O14</span>Alessio, H. M., Malay, N., Maurer, K., Bailer, A. J., &amp; Rubin, B. (2017). Examining the effect of proctoring on online test scores. <em>Online Learning</em>, 21(1). <a href="https://olj.onlinelearningconsortium.org/index.php/olj/article/download/885/257/4941">PDF</a> · <a href="https://doi.org/10.24059/olj.v21i1.885">DOI</a></li>
+<li id="r-O15"><span class="rid">O15</span>Newton, P. M., &amp; Essex, K. (2024). How common is cheating in online exams and did it increase during the COVID-19 pandemic? A systematic review. <em>Journal of Academic Ethics</em>, 22. <a href="https://link.springer.com/article/10.1007/s10805-023-09485-5">Article</a></li>
+<li id="r-O16"><span class="rid">O16</span>Chan, J. C. K., &amp; Ahn, D. (2023). Unproctored online exams provide meaningful assessment of student learning. <em>PNAS</em>, 120(31). <a href="https://doi.org/10.1073/pnas.2302020120">DOI</a></li>
+<li id="r-O17"><span class="rid">O17</span>Newton, P. M. (2023). The validity of unproctored online exams is undermined by cheating (letter on Chan &amp; Ahn). <em>PNAS</em>, 120(41). <a href="https://cronfa.swan.ac.uk/Record/cronfa64657">Repository copy</a> · <a href="https://doi.org/10.1073/pnas.2312978120">DOI</a></li>
+<li id="r-O18"><span class="rid">O18</span>Scarfe, P., Watcham, K., Clarke, A., &amp; Roesch, E. (2024). A real-world test of artificial intelligence infiltration of a university examinations system: A "Turing Test" case study. <em>PLOS ONE</em>, 19(6). <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0305354">Article</a></li>
+<li id="r-O19"><span class="rid">O19</span>Newton, P. M., &amp; Xiromeriti, M. (2024). ChatGPT performance on multiple choice question examinations in higher education: A pragmatic scoping review. <em>Assessment &amp; Evaluation in Higher Education</em>, 49(6). <a href="https://cronfa.swan.ac.uk/Record/cronfa65458">Repository copy</a> · <a href="https://doi.org/10.1080/02602938.2023.2299059">DOI</a></li>
+</ol>
+<h4>Accommodations and accessibility</h4>
+<ol>
+<li id="r-O20"><span class="rid">O20</span>Gernsbacher, M. A., Soicher, R. N., &amp; Becker-Blease, K. A. (2020). Four empirically based reasons not to administer time-limited tests. <em>Translational Issues in Psychological Science</em>, 6(2). <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7314377/">Article (PMC)</a></li>
+<li id="r-O21"><span class="rid">O21</span>Spenceley, L. M., &amp; Wheeler, S. (2016). The use of extended time by college students with disabilities. <em>Journal of Postsecondary Education and Disability</em>, 29(2). <a href="https://files.eric.ed.gov/fulltext/EJ1113036.pdf">PDF (ERIC)</a></li>
+<li id="r-O22"><span class="rid">O22</span>Sokal, L., &amp; Vermette, L. A. (2017). Double time? Examining extended testing time accommodations in postsecondary settings. <em>Journal of Postsecondary Education and Disability</em>, 30(2). <a href="https://files.eric.ed.gov/fulltext/EJ1153576.pdf">PDF (ERIC)</a></li>
+<li id="r-O23"><span class="rid">O23</span>Nisbet, P. (2020). Assistive technologies to access print resources for students with visual impairment: Implications for accommodations in high stakes assessments. <em>British Journal of Visual Impairment</em>, 38(2). <a href="https://www.pure.ed.ac.uk/ws/portalfiles/portal/135008703/ACCEPT_1.PDF">Author PDF</a> · <a href="https://doi.org/10.1177/0264619619899678">DOI</a></li>
+</ol>
+<h4>Frequent testing, retakes and anxiety</h4>
+<ol>
+<li id="r-O24"><span class="rid">O24</span>Yang, C., Luo, L., Vadillo, M. A., Yu, R., &amp; Shanks, D. R. (2021). Testing (quizzing) boosts classroom learning: A systematic and meta-analytic review. <em>Psychological Bulletin</em>, 147(4). <a href="https://doi.org/10.1037/bul0000309">DOI</a> <span class="flag">Read in part</span></li>
+<li id="r-O25"><span class="rid">O25</span>Yang, C., Li, J., Zhao, W., Luo, L., &amp; Shanks, D. R. (2023). Do practice tests (quizzes) reduce or provoke test anxiety? A meta-analytic review. <em>Educational Psychology Review</em>, 35. <a href="https://discovery.ucl.ac.uk/id/eprint/10177686/">UCL repository</a> · <a href="https://doi.org/10.1007/s10648-023-09801-w">DOI</a></li>
+<li id="r-O26"><span class="rid">O26</span>Morphew, J. W., Silva, M., Herman, G., &amp; West, M. (2020). Frequent mastery testing with second-chance exams leads to enhanced student learning in undergraduate engineering. <em>Applied Cognitive Psychology</em>, 34(1). <a href="https://lagrange.mechse.illinois.edu/pubs/MoSiHeWe2020/MoSiHeWe2020.pdf">PDF</a> · <a href="https://doi.org/10.1002/acp.3605">DOI</a></li>
+<li id="r-O27"><span class="rid">O27</span>Agarwal, P. K., Nunes, L. D., &amp; Blunt, J. R. (2021). Retrieval practice consistently benefits student learning: A systematic review of applied research in schools and classrooms. <em>Educational Psychology Review</em>, 33. <a href="https://doi.org/10.1007/s10648-021-09595-9">DOI</a></li>
+<li id="r-O28"><span class="rid">O28</span>Salehi, S., Cotner, S., Azarin, S. M., et al. (2019). Gender performance gaps across different assessment methods and the underlying mechanisms: The case of incoming preparation and test anxiety. <em>Frontiers in Education</em>, 4. <a href="https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2019.00107/full">Article</a></li>
+</ol>
+<h4>Item banks and automatic item generation</h4>
+<ol>
+<li id="r-O29"><span class="rid">O29</span>Rush, B. R., Rankin, D. C., &amp; White, B. J. (2016). The impact of item-writing flaws and item complexity on examination item difficulty and discrimination value. <em>BMC Medical Education</em>, 16. <a href="https://doi.org/10.1186/s12909-016-0773-3">DOI</a></li>
+<li id="r-O30"><span class="rid">O30</span>Pugh, D., De Champlain, A., Gierl, M., Lai, H., &amp; Touchie, C. (2020). Can automated item generation be used to develop high quality MCQs that assess application of knowledge? <em>Research and Practice in Technology Enhanced Learning</em>, 15. <a href="https://doi.org/10.1186/s41039-020-00134-8">DOI</a></li>
+<li id="r-O31"><span class="rid">O31</span>Kurdi, G., Leo, J., Parsia, B., Sattler, U., &amp; Al-Emari, S. (2020). A systematic review of automatic question generation for educational purposes. <em>International Journal of AI in Education</em>, 30. <a href="https://link.springer.com/article/10.1007/s40593-019-00186-y">Article</a> · <a href="https://doi.org/10.1007/s40593-019-00186-y">DOI</a> <span class="flag">Read in part</span></li>
+<li id="r-O32"><span class="rid">O32</span>Law, A. K. K., et al. (2025). AI versus human-generated multiple-choice questions for medical education: A cohort study in a high-stakes examination. <em>BMC Medical Education</em>, 25. <a href="https://doi.org/10.1186/s12909-025-06796-6">DOI</a></li>
+<li id="r-O33"><span class="rid">O33</span>Westacott, R., et al. (2023). Automated item generation: Impact of item variants on performance and standard setting. <em>BMC Medical Education</em>, 23. <a href="https://doi.org/10.1186/s12909-023-04457-0">DOI</a></li>
+</ol>
+
+<h3>I · Institutional documents and standards</h3>
+<ol>
+<li id="r-I1"><span class="rid">I1</span>National College Testing Association. (2025). <em>NCTA Standards and Guidelines for Test Centers</em> (2nd ed.). <a href="https://web1.msu.montana.edu/testing/_resources/NCTA%20Standards%20and%20Guidelines%20for%20Test%20Centers.pdf">PDF</a></li>
+<li id="r-I2"><span class="rid">I2</span>UC San Diego Triton Testing Center. (2025). <em>CBTF Service Level Agreement, Fall 2025</em>. <a href="https://tritontesting.ucsd.edu/computer-based-testing/instructors/SLA-TTC-CBTF-Service-Level-Agreement-FA25-9.18.2025.pdf">PDF</a></li>
+<li id="r-I3"><span class="rid">I3</span>UBC Okanagan Centre for Teaching and Learning. (2024). <em>Recommendations for Computer Exams</em>. <a href="https://ctl.ok.ubc.ca/wp-content/uploads/sites/186/2024/10/Recommendations-for-Online-Exams.pdf">PDF</a></li>
+<li id="r-I4"><span class="rid">I4</span>University of Utah Testing Center. (2022). <em>Annual Report 2021–22</em>. <a href="https://www.studentaffairs.utah.edu/assessment/_resources/documents/annual-reports/testing.center.annualreport.22.pdf">PDF</a> <span class="flag">Link may be offline</span> · Later edition with charts covering 2020–2024: <a href="https://studentaffairs.utah.edu/_resources/documents/annual-reports/2023-2024/testing-center.pdf">Annual Report 2023–24</a></li>
+<li id="r-I5"><span class="rid">I5</span>University of Illinois CBTF website, accessed October 2026: <a href="https://cbtf.illinois.edu/">Home</a> · <a href="https://cbtf.illinois.edu/about/best-practices">Best practices</a> · <a href="https://cbtf.illinois.edu/students/rules">Student rules</a> · <a href="https://cbtf.illinois.edu/students/dres">Accommodations</a> · <a href="https://cbtf.illinois.edu/faculty/missed">Missed exams</a> · <a href="https://cbtf.illinois.edu/faculty/philosophy">Philosophy</a> · <a href="https://cbtf.illinois.edu/faculty/prospective">Prospective faculty</a> · <a href="https://cbtf.illinois.edu/faculty/FAQ">Faculty FAQ</a> · <a href="https://cbtf.illinois.edu/faculty/syllabus">Syllabus statement</a> · <a href="https://cbtf.illinois.edu/faculty/academic-integrity">Academic integrity</a></li>
+<li id="r-I6"><span class="rid">I6</span>PrairieTest documentation for testing-center staff: <a href="https://us.prairietest.com/pt/docs/center/welcome">Welcome</a> · <a href="https://us.prairietest.com/pt/docs/center/running-exams-center">Running exams</a> · <a href="https://us.prairietest.com/pt/docs/center/accommodations">Accommodations</a> · <a href="https://us.prairietest.com/pt/docs/center/security-center">Security</a></li>
+<li id="r-I7"><span class="rid">I7</span>Fox, A. Computer-based testing at UC Berkeley (project page, 2026; accessed October 2026). <a href="https://armandofox.com/cbtf">Page</a></li>
+</ol>
+</div>
+</article>
+</main>
+</div>
