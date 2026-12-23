@@ -11,117 +11,14 @@
 </head>
 <body class="reading">
 <div class="wrap">
-<p class="crumb"><a href="../index.html">Knowledge base</a></p>
-<article id="doc"><p>Loading proctor instructions…</p></article>
+<nav class="crumbs" aria-label="Breadcrumb">
+<a href="../index.html">Home</a>
+<span class="sep" aria-hidden="true">/</span>
+<span aria-current="page">For proctors</span>
+</nav>
+<article id="doc" data-src="proctor-instructions.md"><p>Loading proctor instructions…</p></article>
 <p class="source">Written in <a href="proctor-instructions.md">proctor-instructions.md</a>. Edit that file. This page displays it.</p>
 </div>
-<script>
-(function () {
-  var doc = document.getElementById("doc");
-
-  function escapeHtml(s) {
-    return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-  }
-
-  function safeUrl(url) {
-    var u = url.trim().replace(/&amp;/g, "&");
-    if (/^(https?:|mailto:)/i.test(u)) return u;
-    if (/^[a-z][a-z0-9+.-]*:/i.test(u)) return "";
-    if (u.indexOf("//") === 0) return "";
-    return u;
-  }
-
-  function inline(s) {
-    s = escapeHtml(s);
-    s = s.replace(/`([^`]+)`/g, "<code>$1</code>");
-    s = s.replace(/\[([^\]]+)\]\(([^)]+)\)/g, function (_, text, url) {
-      var href = safeUrl(url);
-      if (!href) return text;
-      return '<a href="' + href.replace(/"/g, "%22") + '">' + text + "</a>";
-    });
-    s = s.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
-    s = s.replace(/(^|[^*])\*([^*]+)\*/g, "$1<em>$2</em>");
-    return s;
-  }
-
-  function render(md) {
-    var lines = md.replace(/\r\n/g, "\n").replace(/\r/g, "\n").split("\n");
-    var html = [];
-    var i = 0;
-    while (i < lines.length) {
-      var line = lines[i];
-      if (!line.trim()) { i++; continue; }
-      if (/^```/.test(line)) {
-        var code = [];
-        i++;
-        while (i < lines.length && !/^```/.test(lines[i])) { code.push(escapeHtml(lines[i])); i++; }
-        i++;
-        html.push("<pre><code>" + code.join("\n") + "</code></pre>");
-        continue;
-      }
-      var heading = /^(#{1,3})\s+(.*)$/.exec(line);
-      if (heading) {
-        var level = heading[1].length;
-        html.push("<h" + level + ">" + inline(heading[2]) + "</h" + level + ">");
-        i++;
-        continue;
-      }
-      if (/^---+$/.test(line.trim()) || /^\*\*\*+$/.test(line.trim())) {
-        html.push("<hr>");
-        i++;
-        continue;
-      }
-      if (/^>\s?/.test(line)) {
-        var quote = [];
-        while (i < lines.length && /^>\s?/.test(lines[i])) {
-          quote.push(lines[i].replace(/^>\s?/, ""));
-          i++;
-        }
-        html.push("<blockquote><p>" + inline(quote.join(" ")) + "</p></blockquote>");
-        continue;
-      }
-      if (/^\s*[-*]\s+/.test(line)) {
-        var items = [];
-        while (i < lines.length && /^\s*[-*]\s+/.test(lines[i])) {
-          items.push("<li>" + inline(lines[i].replace(/^\s*[-*]\s+/, "")) + "</li>");
-          i++;
-        }
-        html.push("<ul>" + items.join("") + "</ul>");
-        continue;
-      }
-      if (/^\s*\d+\.\s+/.test(line)) {
-        var ordered = [];
-        while (i < lines.length && /^\s*\d+\.\s+/.test(lines[i])) {
-          ordered.push("<li>" + inline(lines[i].replace(/^\s*\d+\.\s+/, "")) + "</li>");
-          i++;
-        }
-        html.push("<ol>" + ordered.join("") + "</ol>");
-        continue;
-      }
-      var para = [];
-      while (i < lines.length && lines[i].trim() && !/^(#{1,3}\s|```|>\s?|\s*[-*]\s+|\s*\d+\.\s+|---+$|\*\*\*+$)/.test(lines[i])) {
-        para.push(lines[i].trim());
-        i++;
-      }
-      html.push("<p>" + inline(para.join(" ")) + "</p>");
-    }
-    return html.join("\n");
-  }
-
-  function showMissing() {
-    doc.innerHTML = '<div class="missing"><p>Write and read the instructions in <a href="proctor-instructions.md">proctor-instructions.md</a>.</p><p>This page shows a formatted copy of that file. If you opened this HTML file directly, the browser cannot load the markdown beside it, so use the markdown file itself.</p></div>';
-  }
-
-  fetch("proctor-instructions.md", { cache: "no-store" })
-    .then(function (res) {
-      if (!res.ok) throw new Error(String(res.status));
-      return res.text();
-    })
-    .then(function (text) {
-      doc.innerHTML = render(text);
-    })
-    .catch(showMissing);
-})();
-</script>
+<script src="../render-markdown.js"></script>
 </body>
 </html>

@@ -45,9 +45,11 @@ nav.toc .n{font-family:var(--f-mono);color:var(--muted);font-size:12px;display:i
 main{min-width:0}
 article{max-width:46rem}
 header.masthead{border-bottom:2px solid var(--ink);padding-bottom:20px;margin-bottom:28px}
-.crumb{font-family:var(--f-display);font-size:13px;margin:0 0 12px}
-.crumb a{color:var(--muted);text-decoration:none}
-.crumb a:hover,.crumb a:focus-visible{color:var(--accent);text-decoration:underline}
+.crumbs{font-family:var(--f-display);font-size:13px;margin:0 0 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--muted)}
+.crumbs a{color:var(--muted);text-decoration:none}
+.crumbs a:hover,.crumbs a:focus-visible{color:var(--accent);text-decoration:underline}
+.crumbs [aria-current="page"]{color:var(--ink)}
+.crumbs .sep{color:var(--muted)}
 .eyebrow{font-family:var(--f-display);text-transform:uppercase;letter-spacing:.08em;font-size:12px;color:var(--muted);font-weight:600;margin:0 0 8px}
 h1{font-family:var(--f-display);font-weight:700;font-size:clamp(30px,5vw,44px);line-height:1.08;margin:0 0 12px;text-wrap:balance;letter-spacing:-.01em}
 .lede{font-size:19px;color:var(--ink);margin:0 0 14px}
@@ -118,7 +120,7 @@ hr{border:0;border-top:1px solid var(--rule);margin:28px 0}
 
 /* Reading pages for the markdown documents */
 .reading .wrap,.proctor .wrap{max-width:46rem;display:block;padding:32px max(20px, env(safe-area-inset-right, 0px)) 80px max(20px, env(safe-area-inset-left, 0px))}
-.reading .crumb,.proctor .crumb{margin-bottom:18px}
+.reading .crumbs,.proctor .crumbs{margin-bottom:18px}
 .reading h2,.proctor h2{margin:40px 0 12px}
 .source{font-family:var(--f-display);font-size:13px;color:var(--muted);margin:28px 0 0;padding-top:14px;border-top:1px solid var(--rule)}
 .missing{background:var(--sheet);border:1px solid var(--rule);border-radius:8px;padding:16px 18px}

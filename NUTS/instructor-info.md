@@ -1,0 +1,99 @@
+# Computer-Based Testing Center: Information for Instructors
+
+
+## What the center does for you
+
+The Computer-Based Testing Center runs your assessments for you: scheduling, proctoring, missed exams, and incident reports. You supply the exam content. Students book a time within a multi-day window and take the exam on a center computer, under supervision of two trained proctors.
+
+Current constraints:
+
+- **Not simultaneous.** Students test at different times, so each student gets a different exam drawn from randomized question pools.
+- **No clarifying questions.** Proctors do not know your course. Students flag problems with a “Report an issue” button inside the exam.
+- **No paper in or out.** Formula sheets and references are provided digitally inside the exam. The center supplies scratch paper and collects it.
+- **Standard lengths.** Exams fit 50-minute slots during the quarter.
+
+This model has run at UIUC for over ten years. In Fall 2025 it ran more than 130,000 exams there. It has been adopted in multiple other universities such as UC Berkeley, UC San Diego, UC Riverside, University of British Colombia, and others, who shared their process via peer-reviewed conference proceedints and whose experience we rely on in building McC testing center.  
+
+
+## Is your course a good fit?
+
+The center works best for courses whose exams can be graded automatically or mostly automatically, such as numeric, symbolic, code, diagram and multiple-choice questions, OR whose open-ended exams can be administered by Socratic Test. Your course is ready if you can say yes to each of these:
+
+- You can fix your exam dates before the quarter starts.
+- You are comfortable handing exam logistics to center staff.
+- Your exams fit a 50-minute slot, with no printed materials and students testing at different times.
+- Exams can be delivered via  PrairieLearn or Socratic Test.  
+ 
+
+## How exams run
+
+Each exam is open for a 3-day window. 
+
+| Item | Standard |
+| --- | --- |
+| Slot lengths | 50 minutes during the quarter,  starting on the hour |
+| Booking opens | About 2 weeks before the window |
+| Rescheduling | Students can change their booking until their slot starts |
+| Hours | \[Center hours,   12 pm to 6 pm MWF and 2 pm to 8 pm T and R \] |
+| Location |EG 20 in Tech|
+| Proctoring | Two trained proctors in every session |
+| Allowed materials | Pen or pencil only. The center provides scratch paper. |
+| Not allowed | Phones, smartwatches, earbuds, smart devices, notes, personal calculators. Belongings stay in racks by the door. |
+
+Expect students to book late. At Illinois, about 80% of students book on the window’s last day, so please send the two reminders listed under “Steps to get started.” The center keeps 1 seat free each session as spares for machine failures.
+
+## Designing exams for the center
+
+Consider the following best practices when designing your multiple choice exams:
+
+- **Use at least 3–4 versions of each question.** Draw each exam slot from a pool, with randomized numbers inside each version. At Illinois, a pool of 4 cut the advantage of advance information to about 1.5 points, from 12.8 when everyone got the same question.
+- **Keep some questions exam-only.** Questions students saw as homework scored 5–11 points higher.
+- **Make every question self-explanatory.** Course staff are not in the room. Accept reasonable answer formats so questions are not “finicky.”
+- **Check your data after each exam.** Aim for question averages between 50% and 90%. Most students should finish a 50-minute exam in 40–50 minutes. If average scores rise across the window, your pools probably need more versions.
+
+We have Prarie Learn learning community slack to address PL questions. Ilya can help with setting up Socratic Exams.
+
+<!--
+## Recommended course policies
+
+Because running an exam takes no effort on your part, you can test more often and offer second chances. These are the two policies with the strongest evidence.
+
+**More, shorter exams.** Split the same total exam time into more exams. In an Illinois CS1 course, this raised code-writing scores by 9–13.5 points. Practice tests also reduce test anxiety. Keep to no more than one exam per week in your course.
+
+**Second-chance exams.** Offer an optional retake about one week later, on a different version of the exam. Grade it this way:
+
+- **Recommended: 90-10.** The exam grade is 90% of the better score plus 10% of the worse. Students preferred this policy, more B students retook, and later exam scores improved.
+- **Avoid full grade replacement.** Students skip or under-prepare for the first exam.
+- **Consider an eligibility step**, such as completing extra practice before booking the retake. In one course, a required practice assignment cut retakes from 49% to 34%.
+
+Second chances cut self-reported test anxiety by about 30%. Plan for 35–70% of your students to retake, and tell the center so it can reserve seats.
+-->
+## Accommodations, missed exams and integrity
+
+The center handles these without your involvement unless a decision about grades is needed.
+
+| Situation | What happens | Your role |
+| --- | --- | --- |
+| Accommodations | At present, the McC testing center is not able to handle accommodations, students should take exams at ANU computers.  
+| Missed booking, window still open | A proctor cancels the missed reservation and the student rebooks. | None |
+| Missed exam, window closed | The center cannot extend windows on its own. | You decide: excuse the exam, extend the window for that student, or set another option. |
+| Computer failure | The student moves to a spare machine with 5 extra minutes. | None |
+| Outage that stops a session | Affected students rebook, and you receive the list. | None |
+| Broken or unclear question | Students use “Report an issue” in the exam. Students must file any complaint before leaving the room. | Name a technical contact who can fix questions quickly. |
+| Suspected cheating | Staff compile the evidence (proctor notes, camera footage) and prepare the report. | Review the report and submit it through standard process. |
+
+At Illinois, fewer than 0.05% of reservations led to an actionable integrity violation.
+
+## Steps to get started
+
+Request service one quarter ahead. Returning courses get priority, then new courses.
+
+1. **Before the quarter starts:** submit your exam plan (number of exams, lengths, preferred weeks, expected enrollment and retakes) to \[center contact\]. Finalize your exam windows with the center and add the center’s syllabus statement to your syllabus.
+
+2. **Week 1:** enroll your students in the scheduler and ask them to complete the center orientation.
+3. **One week before each window:** link the exam to its window, and test-run it in the center.  
+4. **When booking opens:** remind students to book early.
+5. **One or two days into the window:** remind anyone who has not booked to do so right away.
+6. **After each window:** review question statistics and the score trend across the window, and rebalance pools as needed.
+
+Questions: \[center contact name, email, website\]
