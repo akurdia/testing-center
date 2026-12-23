@@ -116,9 +116,9 @@ hr{border:0;border-top:1px solid var(--rule);margin:28px 0}
 .card .foot{margin-top:auto;padding-top:14px;font-family:var(--f-display);font-size:13px;font-weight:600;color:var(--accent)}
 .file{white-space:nowrap}
 
-/* Proctor instructions */
-.proctor .wrap{max-width:46rem;display:block;padding:32px max(20px, env(safe-area-inset-right, 0px)) 80px max(20px, env(safe-area-inset-left, 0px))}
-.proctor .crumb{margin-bottom:18px}
-.proctor h2{margin:40px 0 12px}
+/* Reading pages for the markdown documents */
+.reading .wrap,.proctor .wrap{max-width:46rem;display:block;padding:32px max(20px, env(safe-area-inset-right, 0px)) 80px max(20px, env(safe-area-inset-left, 0px))}
+.reading .crumb,.proctor .crumb{margin-bottom:18px}
+.reading h2,.proctor h2{margin:40px 0 12px}
 .source{font-family:var(--f-display);font-size:13px;color:var(--muted);margin:28px 0 0;padding-top:14px;border-top:1px solid var(--rule)}
 .missing{background:var(--sheet);border:1px solid var(--rule);border-radius:8px;padding:16px 18px}
