@@ -1,6 +1,6 @@
 # Proctor instructions
 
-Procedures for proctors in the Northwestern testing center pilot, in Tech EG20. Edit this file. The home page links here.
+Procedures for proctors in the Northwestern testing center pilot, in Tech EG20.
 
 On a shift, follow this document. How to use Portico, the scheduler, at the desk and for each kind of exam (Socratic Test, PrairieLearn and paper) is in [Using Portico at the desk](proctor-portico.html). The literature review is background from other centers, for decisions that are not written here yet.
 
@@ -38,7 +38,7 @@ Arrive 15 minutes before the first session.
 
 ## Check-in
 
-Students should arrive 10–15 minutes early. Check-in opens shortly before a booked start (the desk says when) and closes 10 minutes after it. Late arrivals get no extra time.
+Students should arrive 10–15 minutes early. Check-in opens shortly before a booked start and closes shortly after it; the desk says when, and so does each student’s confirmation email. Late arrivals get no extra time.
 
 Check each student in this order. Scan the card last: once a student is checked in, their exam opens at their seat.
 
@@ -64,8 +64,8 @@ If a student refuses any part of the check, don’t scan their card. Call the co
 ### Early, late, and no booking
 
 - **Early:** ask them to wait outside until check-in opens for their time.
-- **Late, within 10 minutes:** check them in. Their exam still ends at their booked end.
-- **More than 10 minutes late:** don’t check them in. Tell them they have missed this booking. Portico releases it and emails them, and they can book another time while the exam’s window is open. If the window has closed, they contact their instructor.
+- **Late, while check-in is still open:** check them in. Their exam still ends at their booked end.
+- **Late, after check-in has closed:** Portico won’t check them in, and you don’t force it. Tell them they have missed this booking. Portico releases it and emails them, and they can book another time while the exam’s window is open. If the window has closed, they contact their instructor.
 - **No booking:** if their exam is open now and a seat is free for their whole time, Portico offers to seat them now. Otherwise they book a later time in Portico.
 - **No photo ID:** don’t check them in. They can come back with one while check-in is open, or book another time.
 
@@ -119,14 +119,15 @@ At the end of the last session:
 | A student feels unwell | Let them leave, check them out, and report an incident (“Something else”), saying what happened. They contact their instructor. In an emergency, call 911. |
 | Fire alarm | Everyone leaves at once, including you; belongings stay on the racks. Take the day’s list. Back in the room, give everyone the minutes lost (**More time for everyone**, with the reason). |
 | Portico or the network is down | Use the printed day’s list: write down who arrives and when, and call the coordinator. See “When something goes wrong” in [Using Portico at the desk](proctor-portico.html). |
+| An outage stops students working | Don’t check anyone out while you wait. If it is fixed, give everyone the minutes lost (**More time for everyone**, with the reason). If the session can’t go on, call the coordinator before you send anyone away, and report an incident (“A technical problem”) on each sitting. A sitting that has begun counts as the student’s booking, so their instructor decides what happens next. |
 | A student disputes a rule | Don’t argue. Call the coordinator, and write down what happened. |
 
 Coordinator on duty: \[name and phone\]. IT: \[name and phone\].
 
 ## Accommodations
 
-- **In this pilot, students with accommodations through AccessibleNU take their exams at AccessibleNU,** not in EG20 (see [Information for instructors](instructor-info.html)).
-- **Some students sit here with extra time** that their professor set in Portico. Their booking is already longer, and the desk shows “Extended time” on their seat. There is nothing for you to do. They may still be working when others leave: don’t hurry them.
+- **Extra time is already in the booking.** Professors enter their students’ extra time in Portico, so the booking is longer, and the desk shows “Extended time” on the student’s seat. There is nothing for you to do. They may still be working when others leave: don’t hurry them.
+- **Students whose accommodations the room can’t provide** take their exams at AccessibleNU, and aren’t booked here.
 - **Accessible seats:** Portico gives them first to students who need one. If the desk asks you to move a student to make room (“Move … to seat …, then check in …”), press the button: it does both steps. Tell the moved student where to go.
-- **Never add time at the desk for an accommodation the booking doesn’t show,** and never ask a student about a disability. If a student says their booking is missing an accommodation, tell them that accommodations can’t be added at the desk. They can take the exam as booked. Or they can leave without checking in, contact AccessibleNU and their instructor, and book again once their accommodation is in Portico.
+- **Never add time at the desk for an accommodation the booking doesn’t show,** and never ask a student about a disability. If a student says their booking is missing an accommodation, tell them that accommodations can’t be added at the desk. They can take the exam as booked. Or they can leave without checking in, give their instructor their accommodation letter, and book again once their extra time is in Portico.
 - **Keep accommodations private.** Never mention a student’s extra time or seat needs aloud.

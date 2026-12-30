@@ -65,11 +65,13 @@ Use **Everyone but** for students who take the exam at AccessibleNU. They don’
 
 ## Extra time
 
-In this pilot, students with accommodations take their exams at AccessibleNU (see [Information for instructors](instructor-info.html)). For any student who takes your exam in the testing room with extra time, set it in Portico: accommodation letters come to you, so the extra time is yours to enter. Under **My courses**, press **Extra time** beside the course. For each student, choose standard time, time and a quarter, time and a half, double time, or something else. Or paste a list from a spreadsheet: an ID or email, then a time (such as 1.5 or 150%). Look it over, then save.
+Accommodation letters come to you, so you enter your students’ extra time in Portico. Under **My courses**, press **Extra time** beside the course. For each student, choose standard time, time and a quarter, time and a half, double time, or something else. Or paste a list from a spreadsheet: an ID or email, then a time (such as 1.5 or 150%). Look it over, then save.
 
 - If Socratic Test has different extra time for some students, choosing the exam from Socratic Test lists them, and takes Socratic Test’s for the course in one step.
 - When you change a student’s extra time, their bookings ahead are lengthened where the room has space. Portico emails them. If a booking can’t be lengthened, Portico asks the student to choose another time.
-- Extra time set in Portico applies only in the testing room. Accessible seats are the testing center’s to set.
+- Extra time set in Portico applies only in the testing room.
+- **Accessible seats** are the testing center’s to set. Tell the center about any student whose letter asks for one.
+- **A student whose accommodation the room can’t provide** takes the exam at AccessibleNU. Arrange it with them, and leave the student out under **Who takes it**.
 
 ## Submitting it for approval
 
