@@ -36,6 +36,7 @@ Each exam is open for a 3-day window.
 | Rescheduling | Students can change their booking until their slot starts |
 | Hours | \[Center hours,   12 pm to 6 pm MWF and 2 pm to 8 pm T and R \] |
 | Location |EG 20 in Tech|
+| Scheduler | Portico, at [porticotest.com](https://porticotest.com). Students book their own times there, and you set up your exams and follow the bookings there. See [Setting up your exam in Portico](instructor-portico.html). |
 | Proctoring | Two trained proctors in every session |
 | Allowed materials | Pen or pencil only. The center provides scratch paper. |
 | Not allowed | Phones, smartwatches, earbuds, smart devices, notes, personal calculators. Belongings stay in racks by the door. |
@@ -74,9 +75,9 @@ The center handles these without your involvement unless a decision about grades
 
 | Situation | What happens | Your role |
 | --- | --- | --- |
-| Accommodations | At present, the McC testing center is not able to handle accommodations, students should take exams at ANU computers.  
-| Missed booking, window still open | A proctor cancels the missed reservation and the student rebooks. | None |
-| Missed exam, window closed | The center cannot extend windows on its own. | You decide: excuse the exam, extend the window for that student, or set another option. |
+| Accommodations | At present, the McC testing center is not able to handle accommodations, students should take exams at ANU computers. | Arrange those students’ exams with AccessibleNU. In Portico, leave them out of the exam (**Who takes it**: everyone but them), so they don’t show as not having booked. |
+| Missed booking, window still open | Portico releases the missed booking when check-in closes, and emails the student how to book again. | None |
+| Missed exam, window closed | The center cannot extend windows on its own. | You decide: excuse the exam, give that student a window of their own in Portico (**A window of their own**, on the exam’s page), or set another option. |
 | Computer failure | The student moves to a spare machine with 5 extra minutes. | None |
 | Outage that stops a session | Affected students rebook, and you receive the list. | None |
 | Broken or unclear question | Students use “Report an issue” in the exam. Students must file any complaint before leaving the room. | Name a technical contact who can fix questions quickly. |
@@ -88,12 +89,13 @@ At Illinois, fewer than 0.05% of reservations led to an actionable integrity vio
 
 Request service one quarter ahead. Returning courses get priority, then new courses.
 
-1. **Before the quarter starts:** submit your exam plan (number of exams, lengths, preferred weeks, expected enrollment and retakes) to \[center contact\]. Finalize your exam windows with the center and add the center’s syllabus statement to your syllabus.
+1. **Before the quarter starts:** submit your exam plan (number of exams, lengths, preferred weeks, expected enrollment and retakes) to \[center contact\], with your class list (an export from Canvas or CAESAR). Finalize your exam windows with the center and add the center’s syllabus statement to your syllabus.
 
-2. **Week 1:** enroll your students in the scheduler and ask them to complete the center orientation.
-3. **One week before each window:** link the exam to its window, and test-run it in the center.  
-4. **When booking opens:** remind students to book early.
-5. **One or two days into the window:** remind anyone who has not booked to do so right away.
-6. **After each window:** review question statistics and the score trend across the window, and rebalance pools as needed.
+2. **Week 1:** check that your course and its students are in Portico, under **My courses**, and ask students to complete the center orientation.
+3. **Two weeks before each window:** set the exam up in Portico and submit it for approval ([how](instructor-portico.html)). Students can book as soon as the center approves it.
+4. **Before the window opens:** run **Check this exam** on the exam’s page in Portico, and test-run the exam in the center.
+5. **When booking opens:** remind students to book early.
+6. **One or two days into the window:** remind anyone who has not booked to do so right away. Portico’s **Not booked yet** list on the exam’s page shows who.
+7. **After each window:** review question statistics and the score trend across the window, and rebalance pools as needed.
 
 Questions: \[center contact name, email, website\]
