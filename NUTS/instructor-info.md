@@ -31,9 +31,9 @@ Each exam is open for a window of several days, which you agree with the center.
 
 | Item | Standard |
 | --- | --- |
-| Exam length | Yours to set. Students choose a start time within your window, at the room’s start times. |
+| Exam length | Yours to set. Students start on the hour, and each seat needs 10 minutes between students, so an exam of up to 50 minutes takes one hour of a seat (more with extra time). |
 | Booking opens | As soon as the center approves your exam. Submit it at least two weeks before the window. |
-| Rescheduling | Students can change or cancel a booking until shortly before it starts. Their confirmation email says when. |
+| Check-in and changes | Check-in opens 20 minutes before a student’s start and closes 10 minutes after it. Students can change or cancel a booking until 10 minutes before it starts. |
 | Hours | \[Center hours,   12 pm to 6 pm MWF and 2 pm to 8 pm T and R \] |
 | Location |EG 20 in Tech|
 | Scheduler | Portico, at [porticotest.com](https://porticotest.com). Students book their own times there, and you set up your exams and follow the bookings there. See [Setting up your exam in Portico](instructor-portico.html). |

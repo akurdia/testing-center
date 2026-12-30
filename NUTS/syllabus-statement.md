@@ -8,8 +8,8 @@ Before your first exam, you will need to complete a short practice exam in the C
 
 ## Booking and arriving
 
-- **Book early.** You book in Portico, at [porticotest.com](https://porticotest.com), signing in with your NetID. Booking usually opens about two weeks before each exam window. Slots on the last day of a window fill first. You can change or cancel your booking until shortly before it starts; your confirmation email says when.
-- **Arrive 10–15 minutes early.** Late arrivals get no extra time. Check-in closes shortly after your start time, and your confirmation email says when. After that, you have missed your booking.
+- **Book early.** You book in Portico, at [porticotest.com](https://porticotest.com), signing in with your NetID. Booking usually opens about two weeks before each exam window. Slots on the last day of a window fill first. You can change or cancel your booking until 10 minutes before it starts.
+- **Arrive 10–15 minutes early.** Check-in opens 20 minutes before your start time and closes 10 minutes after it. After that, you have missed your booking. Late arrivals get no extra time.
 - **Bring your Wildcard.** You must show a photo ID to check in.
 - **Bring only a pen or pencil.** The CBTC provides scratch paper and access to all allowed exam tools.  
 - **Leave everything else in your bag.** Phones, calculators, smartwatches, smart glasses and other smart gear, fitness trackers, earbuds and notes go in your bag on the racks by the door. Keeping a device with you counts as cheating, even if it is switched off.

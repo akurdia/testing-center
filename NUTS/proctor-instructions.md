@@ -38,7 +38,7 @@ Arrive 15 minutes before the first session.
 
 ## Check-in
 
-Students should arrive 10–15 minutes early. Check-in opens shortly before a booked start and closes shortly after it; the desk says when, and so does each student’s confirmation email. Late arrivals get no extra time.
+Students should arrive 10–15 minutes early. Check-in opens 20 minutes before a booked start and closes 10 minutes after it. These are Portico’s settings for EG20, and each student’s confirmation email gives the same times. Late arrivals get no extra time.
 
 Check each student in this order. Scan the card last: once a student is checked in, their exam opens at their seat.
 
@@ -63,9 +63,9 @@ If a student refuses any part of the check, don’t scan their card. Call the co
 
 ### Early, late, and no booking
 
-- **Early:** ask them to wait outside until check-in opens for their time.
-- **Late, while check-in is still open:** check them in. Their exam still ends at their booked end.
-- **Late, after check-in has closed:** Portico won’t check them in, and you don’t force it. Tell them they have missed this booking. Portico releases it and emails them, and they can book another time while the exam’s window is open. If the window has closed, they contact their instructor.
+- **Early:** ask them to wait outside until check-in opens, 20 minutes before their time.
+- **Late, within 10 minutes of the start:** check them in. Their exam still ends at their booked end.
+- **More than 10 minutes late:** Portico won’t check them in, and you don’t force it. Tell them they have missed this booking. Portico releases it and emails them, and they can book another time while the exam’s window is open. If the window has closed, they contact their instructor.
 - **No booking:** if their exam is open now and a seat is free for their whole time, Portico offers to seat them now. Otherwise they book a later time in Portico.
 - **No photo ID:** don’t check them in. They can come back with one while check-in is open, or book another time.
 
