@@ -126,8 +126,36 @@ Coordinator on duty: \[name and phone\]. IT: \[name and phone\].
 
 ## Accommodations
 
+In Winter 27 accommodations are handled by ANU. Proctors should not provide any accommodations.
+
 - **Extra time is already in the booking.** Professors enter their students’ extra time in Portico, so the booking is longer, and the desk shows “Extended time” on the student’s seat. There is nothing for you to do. They may still be working when others leave: don’t hurry them.
 - **Students whose accommodations the room can’t provide** take their exams at AccessibleNU, and aren’t booked here.
 - **Accessible seats:** Portico gives them first to students who need one. If the desk asks you to move a student to make room (“Move … to seat …, then check in …”), press the button: it does both steps. Tell the moved student where to go.
 - **Never add time at the desk for an accommodation the booking doesn’t show,** and never ask a student about a disability. If a student says their booking is missing an accommodation, tell them that accommodations can’t be added at the desk. They can take the exam as booked. Or they can leave without checking in, give their instructor their accommodation letter, and book again once their extra time is in Portico.
 - **Keep accommodations private.** Never mention a student’s extra time or seat needs aloud.
+
+## Weekly schedule
+
+| Time    | Monday                           | Tuesday                    | Wednesday               | Thursday              | Friday                         |
+| ------- | -------------------------------- | -------------------------- | ----------------------- | --------------------- | ------------------------------ |
+| 12–2 PM | Alia El-Hilali                   | —                          | Alia El-Hilali          | —                     | Alia El-Hilali, Lello Oljirra  |
+| 2–4 PM  | Jonathan De Sousa, Lello Oljirra | Lello Oljirra, Angel Firpo | Jonathan De Sousa       | Aidan Tum, Eden Hough | Alia El-Hilali, Lello Oljirra  |
+| 4–6 PM  | Jonathan De Sousa, Aidan Tum     | Eden Hough, Angel Firpo    | Eden Hough, Angel Firpo | Aidan Tum, Eden Hough | Jonathan De Sousa, Angel Firpo |
+| 6–8 PM  | —                                | Jonathan De Sousa          | —                       | Jonathan De Sousa     | —                              |
+
+## Weekly hours and preferences
+
+| Person            | Scheduled hours | Preferred hours | Assessment        |
+| ----------------- | --------------- | --------------- | ----------------- |
+| Jonathan De Sousa | 12              | 10–15           | Within preference |
+| Lello Oljirra     | 8               | 8               | Meets preference  |
+| Aidan Tum         | 6               | Up to 6         | At maximum        |
+| Eden Hough        | 8               | 8–10            | Meets preference  |
+| Alia El-Hilali    | 8               | 8–10            | Meets preference  |
+| Angel Firpo       | 8               | 8               | Meets preference  |
+| Maddy Newman      | 0               | 6–10            | Not scheduled     |
+| Allizon Manzo     | 0               | 8–10            | Not scheduled     |
+| Shifah Akamanzi   | 0               | 10–12           | Not scheduled     |
+
+**Total scheduled: 50 person-hours across 6 people.**
+
