@@ -6,6 +6,8 @@ Exams in this course are taken in the Computer-Based Testing Center (CBTC), room
 
 Before your first exam, you will need to complete a short practice exam in the CBTC.  
 
+Two short videos show how to book a time and what happens on the day: [porticotest.com/help/students](https://porticotest.com/help/students).
+
 ## Booking and arriving
 
 - **Book early.** You book in Portico, at [porticotest.com](https://porticotest.com), signing in with your NetID. Booking usually opens about two weeks before each exam window. Slots on the last day of a window fill first. You can change or cancel your booking until 10 minutes before it starts.
